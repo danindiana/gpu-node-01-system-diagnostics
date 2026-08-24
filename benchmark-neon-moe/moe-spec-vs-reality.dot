@@ -1,0 +1,36 @@
+digraph MoESpecVsReality {
+  rankdir=TB;
+  bgcolor="#0b0b18";
+  fontname="Helvetica";
+  fontsize=20;
+  fontcolor="#e0f7ff";
+  labelloc="t";
+  label="Hypothesis vs. Measured Reality";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#12122a", color="#00e5ff", fontcolor="#e0f7ff", penwidth=2];
+  edge [fontname="Helvetica", fontsize=10, color="#00e5ff", fontcolor="#8be9fd"];
+
+  subgraph cluster_hyp {
+    label="Hypothesis";
+    fontcolor="#ff00c8"; style="rounded"; color="#ff00c8";
+    h1 [label="More CPU-resident experts\n= more activation round-trips\nacross PCIe per token", fillcolor="#1a1a3a", color="#ff00c8", fontcolor="#ffd6f7"];
+    h2 [label="Traffic should rise with N,\npossibly enough to make\nGPU1's Gen2 cap matter", fillcolor="#1a1a3a", color="#ff00c8", fontcolor="#ffd6f7"];
+    h1 -> h2;
+  }
+
+  subgraph cluster_real {
+    label="Measured (12 cells, 1B/3B/20B models)";
+    fontcolor="#39ff14"; style="rounded"; color="#39ff14";
+    r1 [label="GPU0: ~0 MB/s at every N,\nevery model size, up to full\nCPU offload of a 20B model", color="#ff9100", fontcolor="#ffd9a8"];
+    r2 [label="GPU1: ~41-70 MB/s at every N --\nidentical to its baseline in the\nzero-offload dense-model test", color="#39ff14", fontcolor="#c8ffb0"];
+    r1 -> r2 [style=invis];
+  }
+
+  why [label="Why: activation vectors are\na few KB/token, not the\nexpert weight matrices --\nweights never move, only\nsmall activations ping-pong\nacross PCIe regardless of N", shape=note, fillcolor="#1a1a3a", color="#ffff00", fontcolor="#fff9c4"];
+
+  gen2 [label="GPU1's Gen2 x16 ceiling: ~8 GB/s\nMeasured peak here: ~78 MB/s\n= under 1% of ceiling, unchanged\nfrom the dense-model result", shape=note, fillcolor="#1a1a3a", color="#39ff14", fontcolor="#c8ffb0"];
+
+  h2 -> r1 [label="  did not hold  ", style=dashed, color="#ff00c8", fontcolor="#ff00c8"];
+  h2 -> r2 [style=dashed, color="#ff00c8", fontcolor="#ff00c8"];
+  r1 -> why [style=dashed, arrowhead=none];
+  r2 -> gen2 [style=dashed, arrowhead=none];
+}

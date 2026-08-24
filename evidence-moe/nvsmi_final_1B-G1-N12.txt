@@ -1,0 +1,15 @@
+        Current                           : N/A
+        Current                           : N/A
+        Current                           : N/A
+            PCIe Generation
+                Current                   : 2
+                Device Current            : 2
+                Current                   : 16x
+        Tx Throughput                     : 14697 KB/s
+        Rx Throughput                     : 51074 KB/s
+        Current                           : N/A
+        Current                           : N/A
+        GPU Current Temp                  : 63 C
+        Memory Current Temp               : N/A
+        Current Power Limit               : 120.00 W
+        Current Power Limit               : N/A

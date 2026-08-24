@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="Diagrams" src="https://img.shields.io/badge/diagrams-14-informational">
+  <img alt="Diagrams" src="https://img.shields.io/badge/diagrams-18-informational">
   <img alt="Made with Graphviz" src="https://img.shields.io/badge/made%20with-graphviz-blue">
   <img alt="Shell" src="https://img.shields.io/badge/shell-bash-yellow">
   <img alt="Platform" src="https://img.shields.io/badge/platform-linux-lightgrey">
@@ -36,6 +36,7 @@
   - [PCIe / GPU I/O set](#pcie--gpu-io-set)
   - [System / security set](#system--security-set)
   - [Benchmark set (dark/neon)](#benchmark-set-darkneon)
+  - [MoE CPU/GPU offload set (dark/neon)](#moe-cpugpu-offload-set-darkneon)
 - [Reports](#reports)
 - [Toolchain](#toolchain)
 - [Redaction policy](#redaction-policy)
@@ -53,7 +54,7 @@ Everything here is a **point-in-time snapshot**, not continuous monitoring — r
 
 ## What's inside
 
-14 diagrams total, each as a Graphviz `.dot` source plus rendered `.png` and `.svg`. Click through to the full-size `.svg` for a crisp/zoomable version.
+18 diagrams total, each as a Graphviz `.dot` source plus rendered `.png` and `.svg`. Click through to the full-size `.svg` for a crisp/zoomable version.
 
 ### PCIe / GPU I/O set
 
@@ -90,6 +91,17 @@ Four more, in their own [`benchmark-neon/`](benchmark-neon/) subfolder with a di
 | [![](benchmark-neon/spec-vs-reality.png)](benchmark-neon/spec-vs-reality.svg) **[spec-vs-reality](benchmark-neon/spec-vs-reality.svg)** | Paper specs predicted the P4000 ~27% faster (more cores, more memory bandwidth) — measured reality was a statistical tie |
 | [![](benchmark-neon/verdict-slot-swap.png)](benchmark-neon/verdict-slot-swap.svg) **[verdict-slot-swap](benchmark-neon/verdict-slot-swap.svg)** | The final verdict, combining this benchmark with the PCIe-throughput finding: swapping slots would change nothing |
 
+### MoE CPU/GPU offload set (dark/neon)
+
+Four more, in [`benchmark-neon-moe/`](benchmark-neon-moe/), answering a follow-up question: does a **Mixture-of-Experts** model with some experts kept on CPU and others on GPU change the PCIe picture? Two small MoE models were pulled specifically for this test (`granite3-moe:1b`, `granite3-moe:3b` — IBM's official Granite MoE architecture) plus a bonus stress pass on the already-local 20B `gpt-oss` MoE model, swept across `llama.cpp`'s `--n-cpu-moe`/`--cpu-moe` CPU-offload flags on both GPUs — 12 test cells total. Short answer: no, it doesn't — see [`MOE_CPU_GPU_OFFLOAD_REPORT.md`](reports/MOE_CPU_GPU_OFFLOAD_REPORT.md) for the full breakdown, including a real (different) bottleneck the test did surface.
+
+| Diagram | What it shows |
+|---|---|
+| [![](benchmark-neon-moe/moe-methodology.png)](benchmark-neon-moe/moe-methodology.svg) **[moe-methodology](benchmark-neon-moe/moe-methodology.svg)** | The 12-cell test matrix: 2 Granite MoE models + gpt-oss:20b, swept across CPU-offload levels, on both GPUs |
+| [![](benchmark-neon-moe/moe-pcie-traffic-vs-n.png)](benchmark-neon-moe/moe-pcie-traffic-vs-n.svg) **[moe-pcie-traffic-vs-n](benchmark-neon-moe/moe-pcie-traffic-vs-n.svg)** | The core result: PCIe Rx/Tx stays flat across every offload level, on both GPUs, at every model size — including a 20B model with every expert forced onto CPU |
+| [![](benchmark-neon-moe/moe-spec-vs-reality.png)](benchmark-neon-moe/moe-spec-vs-reality.svg) **[moe-spec-vs-reality](benchmark-neon-moe/moe-spec-vs-reality.svg)** | Why: expert weights never move across PCIe, only small per-token activation vectors — the hypothesis didn't hold |
+| [![](benchmark-neon-moe/moe-verdict.png)](benchmark-neon-moe/moe-verdict.svg) **[moe-verdict](benchmark-neon-moe/moe-verdict.svg)** | The final verdict, plus the real bottleneck the test surfaced instead: CPU compute caps large-MoE decode speed, not PCIe or GPU choice |
+
 ## Reports
 
 The markdown reports these diagrams were built for, in chronological order:
@@ -98,8 +110,9 @@ The markdown reports these diagrams were built for, in chronological order:
 2. **[sensor_temp_report.md](reports/sensor_temp_report.md)** — CPU/GPU temperatures and SMART disk health.
 3. **[disk_and_net_report.md](reports/disk_and_net_report.md)** — disk and network I/O since boot.
 4. **[PCI_GPU_IO_REPORT.md](reports/PCI_GPU_IO_REPORT.md)** — the verbose PCIe/GPU deep dive: link state, IRQ load, real Ollama token-generation throughput, and a factual correction to an earlier "PCIe runs at full speed" claim (one GPU turned out to have a persistent Gen2 negotiation cap, not a power-state artifact).
+5. **[MOE_CPU_GPU_OFFLOAD_REPORT.md](reports/MOE_CPU_GPU_OFFLOAD_REPORT.md)** — does Mixture-of-Experts CPU/GPU expert offload change the PCIe picture? A 12-cell controlled test (2 small MoE models pulled specifically for this, plus a 20B bonus case) says no — and surfaces a different real bottleneck (CPU compute) instead.
 
-Raw command output backing every finding is in [`evidence/`](evidence/) — numbered `.txt` files from `journalctl`, `nvidia-smi`, `ss`, `ufw status`, `lynis`, and more.
+Raw command output backing every finding is in [`evidence/`](evidence/) — numbered `.txt` files from `journalctl`, `nvidia-smi`, `ss`, `ufw status`, `lynis`, and more. The MoE experiment's 85 raw per-cell files (llama-server logs, `nvidia-smi dmon` traces, IRQ snapshots, responses) are in [`evidence-moe/`](evidence-moe/).
 
 ## Toolchain
 

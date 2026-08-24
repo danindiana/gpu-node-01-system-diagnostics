@@ -1,0 +1,38 @@
+digraph MoEPCIeTrafficVsN {
+  bgcolor="#0b0b18";
+  fontname="Helvetica";
+  fontsize=20;
+  fontcolor="#e0f7ff";
+  labelloc="t";
+  label="PCIe Traffic vs. CPU-Offload Level (N) — Flat, Not Rising";
+
+  chart [shape=plaintext, label=<
+    <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="5" CELLPADDING="4">
+      <TR><TD ALIGN="LEFT"><FONT COLOR="#ff9100" POINT-SIZE="13"><B>GPU0 (Quadro P4000) -- all cells, all models, N=0 through full CPU offload</B></FONT></TD></TR>
+      <TR><TD ALIGN="LEFT" BGCOLOR="#1a1a3a"><FONT COLOR="#ff9100"><B>&#8776; 0 MB/s Rx and Tx in EVERY cell</B></FONT><FONT COLOR="#e0f7ff"> -- including gpt-oss:20b with 20 of 24 layers' experts on CPU</FONT></TD></TR>
+      <TR><TD> </TD></TR>
+      <TR><TD ALIGN="LEFT"><FONT COLOR="#39ff14" POINT-SIZE="13"><B>GPU1 (GTX 1060 6GB) -- Rx (cyan) / Tx (magenta), MB/s</B></FONT></TD></TR>
+
+      <TR><TD ALIGN="LEFT"><FONT COLOR="#e0f7ff">Granite 1B, N=0</FONT></TD><TD BGCOLOR="#00e5ff" WIDTH="247" HEIGHT="16"><FONT COLOR="#0b0b18"> Rx 61.8</FONT></TD></TR>
+      <TR><TD></TD><TD BGCOLOR="#ff00c8" WIDTH="214" HEIGHT="16"><FONT COLOR="#0b0b18"> Tx 53.6</FONT></TD></TR>
+
+      <TR><TD ALIGN="LEFT"><FONT COLOR="#e0f7ff">Granite 1B, N=12</FONT></TD><TD BGCOLOR="#00e5ff" WIDTH="235" HEIGHT="16"><FONT COLOR="#0b0b18"> Rx 58.7</FONT></TD></TR>
+      <TR><TD></TD><TD BGCOLOR="#ff00c8" WIDTH="199" HEIGHT="16"><FONT COLOR="#0b0b18"> Tx 49.8</FONT></TD></TR>
+
+      <TR><TD ALIGN="LEFT"><FONT COLOR="#e0f7ff">Granite 1B, N=24 (full)</FONT></TD><TD BGCOLOR="#00e5ff" WIDTH="278" HEIGHT="16"><FONT COLOR="#0b0b18"> Rx 69.4</FONT></TD></TR>
+      <TR><TD></TD><TD BGCOLOR="#ff00c8" WIDTH="177" HEIGHT="16"><FONT COLOR="#0b0b18"> Tx 44.2</FONT></TD></TR>
+
+      <TR><TD ALIGN="LEFT"><FONT COLOR="#e0f7ff">Granite 3B, N=0</FONT></TD><TD BGCOLOR="#00e5ff" WIDTH="246" HEIGHT="16"><FONT COLOR="#0b0b18"> Rx 61.6</FONT></TD></TR>
+      <TR><TD></TD><TD BGCOLOR="#ff00c8" WIDTH="208" HEIGHT="16"><FONT COLOR="#0b0b18"> Tx 52.0</FONT></TD></TR>
+
+      <TR><TD ALIGN="LEFT"><FONT COLOR="#e0f7ff">Granite 3B, N=32 (full)</FONT></TD><TD BGCOLOR="#00e5ff" WIDTH="240" HEIGHT="16"><FONT COLOR="#0b0b18"> Rx 59.9</FONT></TD></TR>
+      <TR><TD></TD><TD BGCOLOR="#ff00c8" WIDTH="164" HEIGHT="16"><FONT COLOR="#0b0b18"> Tx 40.9</FONT></TD></TR>
+
+      <TR><TD ALIGN="LEFT"><FONT COLOR="#e0f7ff">gpt-oss:20b, full (-cmoe)</FONT></TD><TD BGCOLOR="#00e5ff" WIDTH="231" HEIGHT="16"><FONT COLOR="#0b0b18"> Rx 57.8</FONT></TD></TR>
+      <TR><TD></TD><TD BGCOLOR="#ff00c8" WIDTH="203" HEIGHT="16"><FONT COLOR="#0b0b18"> Tx 50.7</FONT></TD></TR>
+
+      <TR><TD> </TD></TR>
+      <TR><TD ALIGN="LEFT" COLSPAN="2"><FONT COLOR="#ffff00" POINT-SIZE="12"><B>All GPU1 bars land in the same 41-70 MB/s band regardless of N -- this is GPU1's baseline "actively generating" signature, not an offload effect.</B></FONT></TD></TR>
+    </TABLE>
+  >];
+}

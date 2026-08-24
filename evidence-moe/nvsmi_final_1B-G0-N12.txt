@@ -1,0 +1,15 @@
+        Current                           : N/A
+        Current                           : N/A
+        Current                           : N/A
+            PCIe Generation
+                Current                   : 1
+                Device Current            : 1
+                Current                   : 16x
+        Tx Throughput                     : 0 KB/s
+        Rx Throughput                     : 0 KB/s
+        Current                           : N/A
+        Current                           : N/A
+        GPU Current Temp                  : 39 C
+        Memory Current Temp               : N/A
+        Current Power Limit               : 105.00 W
+        Current Power Limit               : N/A

@@ -1,0 +1,27 @@
+digraph MoEVerdict {
+  rankdir=LR;
+  bgcolor="#0b0b18";
+  fontname="Helvetica";
+  fontsize=20;
+  fontcolor="#e0f7ff";
+  labelloc="t";
+  label="Does MoE CPU/GPU Split Change the PCIe-Gen Calculus?";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#12122a", color="#00e5ff", fontcolor="#e0f7ff", penwidth=2];
+  edge [fontname="Helvetica", fontsize=10, color="#00e5ff", fontcolor="#8be9fd"];
+
+  question [label="Question:\ndoes CPU-offloading MoE\nexperts stress PCIe enough\nto matter for GPU1's Gen2 cap?", shape=box3d, fillcolor="#1a1a3a", color="#ff00c8", fontcolor="#ffd6f7"];
+
+  f1 [label="12 cells tested:\nGranite 1B, Granite 3B,\ngpt-oss:20b (full CPU offload)", color="#39ff14", fontcolor="#c8ffb0"];
+
+  f2 [label="PCIe traffic flat across every\noffload level, on both GPUs,\nat every model size", color="#ff9100", fontcolor="#ffd9a8"];
+
+  f3 [label="Decode speed also barely\nchanges with offload level\n(CPU keeps pace at small scale)", color="#39ff14", fontcolor="#c8ffb0"];
+
+  verdict [label="VERDICT: NO\nMoE CPU/GPU offload does not\nchange the PCIe-Gen calculus.\nActivation transfers are too small\nto matter, at any scale tested.", shape=box3d, fillcolor="#2a0a2a", color="#ff00c8", fontcolor="#ff8ce8", penwidth=3];
+
+  bonus [label="Real finding instead:\ngpt-oss:20b decode caps at\n~4.6 tok/s from CPU compute,\nnot GPU or PCIe, once heavily\noffloaded", shape=note, fillcolor="#1a1a3a", color="#ffff00", fontcolor="#fff9c4"];
+
+  question -> f1 -> f2 -> verdict;
+  f1 -> f3 -> verdict;
+  verdict -> bonus [style=dashed, arrowhead=none];
+}

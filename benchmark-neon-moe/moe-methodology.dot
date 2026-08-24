@@ -1,0 +1,43 @@
+digraph MoEMethodology {
+  rankdir=TB;
+  bgcolor="#0b0b18";
+  fontname="Helvetica";
+  fontsize=20;
+  fontcolor="#e0f7ff";
+  labelloc="t";
+  label="MoE CPU/GPU Offload Experiment — Test Matrix (12 cells)";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#12122a", color="#00e5ff", fontcolor="#e0f7ff", penwidth=2];
+  edge [fontname="Helvetica", fontsize=10, color="#00e5ff", fontcolor="#8be9fd"];
+
+  mechanism [label="Mechanism: llama.cpp --n-cpu-moe N\n(N MoE layers' experts on CPU RAM,\nrest on GPU VRAM) and --cpu-moe\n(all experts on CPU)", fillcolor="#1a1a3a", color="#ff00c8", fontcolor="#ffd6f7"];
+
+  subgraph cluster_1b {
+    label="granite3-moe:1b  (24 layers, 32 experts/8 active)";
+    fontcolor="#39ff14"; style="rounded"; color="#39ff14";
+    g1b_g0 [label="GPU0 (P4000)\nN = 0, 12, 24", color="#ff9100", fontcolor="#ffd9a8"];
+    g1b_g1 [label="GPU1 (GTX1060)\nN = 0, 12, 24", color="#39ff14", fontcolor="#c8ffb0"];
+  }
+
+  subgraph cluster_3b {
+    label="granite3-moe:3b  (32 layers, 40 experts/8 active)";
+    fontcolor="#39ff14"; style="rounded"; color="#39ff14";
+    g3b_g0 [label="GPU0 (P4000)\nN = 0, 32", color="#ff9100", fontcolor="#ffd9a8"];
+    g3b_g1 [label="GPU1 (GTX1060)\nN = 0, 32", color="#39ff14", fontcolor="#c8ffb0"];
+  }
+
+  subgraph cluster_oss {
+    label="gpt-oss:20b  (24 layers, 32 experts/4 active) -- bonus stress case";
+    fontcolor="#ff00c8"; style="rounded"; color="#ff00c8";
+    goss_g0 [label="GPU0 (P4000)\n-ncmoe 20 (only fit)", color="#ff9100", fontcolor="#ffd9a8"];
+    goss_g1 [label="GPU1 (GTX1060)\n-cmoe (only fit)", color="#39ff14", fontcolor="#c8ffb0"];
+  }
+
+  measure [label="Per cell: identical prompt,\nnvidia-smi dmon PCIe polling,\n/proc/interrupts before/after,\ndecode tok/s from llama-server log", fillcolor="#1a1a3a", color="#ff00c8", fontcolor="#ffd6f7"];
+
+  mechanism -> g1b_g0; mechanism -> g1b_g1;
+  mechanism -> g3b_g0; mechanism -> g3b_g1;
+  mechanism -> goss_g0; mechanism -> goss_g1;
+  g1b_g0 -> measure; g1b_g1 -> measure;
+  g3b_g0 -> measure; g3b_g1 -> measure;
+  goss_g0 -> measure; goss_g1 -> measure;
+}
