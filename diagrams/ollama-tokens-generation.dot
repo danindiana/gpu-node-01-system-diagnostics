@@ -1,0 +1,35 @@
+digraph OllamaTokensGeneration {
+  rankdir=TB;
+  fontname="Helvetica";
+  fontsize=20;
+  labelloc="t";
+  label="gpu-node-01 — Ollama Instances & Measured Token Throughput (2026-08-24)";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#f5f5f5", color="#888888"];
+  edge [fontname="Helvetica", fontsize=10];
+
+  subgraph cluster_ollama {
+    label="3 concurrent \"ollama serve\" processes";
+    style="rounded";
+    color="#555555";
+
+    systemd_inst [label="ollama.service (systemd)\nPID 10392, *:11434\nCurrently idle -- no model loaded\nLast activity: 2026-08-23 ~13:05 CDT", fillcolor="#dbeafe", color="#2563eb"];
+
+    manual_a [label="Manual instance A (unmanaged)\nPID 18575, user\n127.0.0.1:11435 only", fillcolor="#e0e7ff", color="#4338ca"];
+    manual_b [label="Manual instance B (unmanaged)\nPID 18622, user\n127.0.0.1:11436 only", fillcolor="#e0e7ff", color="#4338ca"];
+
+    llama_a [label="llama-server PID 57495\nport 42537 (127.0.0.1)\nmodel: gemma4:e2b-it-qat\n4.6B Q4_0, vision (mmproj)\nctx 32768", fillcolor="#e0e7ff", color="#4338ca"];
+    llama_b [label="llama-server PID 211719\nport 44455 (127.0.0.1)\nmodel: qwen2.5:0.5b\n494M Q4_K_M, ctx 32768", fillcolor="#e0e7ff", color="#4338ca"];
+  }
+
+  GPU1 [label="GPU1 -- GTX 1060 6GB\n2975 MiB VRAM, 74-80% util", fillcolor="#fde3c8", color="#d97706"];
+  GPU0 [label="GPU0 -- Quadro P4000\n989 MiB VRAM, bursty util", fillcolor="#fde3c8", color="#d97706"];
+
+  manual_a -> llama_a;
+  manual_b -> llama_b;
+  llama_a -> GPU1 [label="prompt eval: 83-894 tok/s\ngeneration eval: 36-42 tok/s\n(5 live samples, /tmp/ollama_gpu1.log)"];
+  llama_b -> GPU0 [label="prompt eval: 5400-5545 tok/s\ngeneration eval: 105-116 tok/s\n(5 live samples, /tmp/ollama_gpu0.log)"];
+
+  note [label="2 of 3 instances are unmanaged:\nstarted manually by user, not systemd\n-> will NOT restart automatically on reboot\nsystemd instance (11434) is idle but\nstill wildcard-bound (ufw restricts to LAN)", shape=note, fillcolor="#fff9c4", color="#ca8a04"];
+
+  systemd_inst -> note [style=dashed, arrowhead=none];
+}

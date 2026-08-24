@@ -1,0 +1,27 @@
+digraph PCIeGPUThroughput {
+  rankdir=TB;
+  fontname="Helvetica";
+  fontsize=20;
+  labelloc="t";
+  label="gpu-node-01 — PCIe Link State & GPU0/GPU1 Throughput (2026-08-24)";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#f5f5f5", color="#888888"];
+  edge [fontname="Helvetica", fontsize=10];
+
+  PCIeRootComplex [label="PCIe Root Complex", fillcolor="#e5e7eb"];
+
+  GPU0 [label="GPU0 — Quadro P4000  (03:00.0)\nGen1 x16 current / Gen3 x16 max\n(device+host max both Gen3 -- no cap)\nTx/Rx ~48 KB/s (sampled)\nUtil 0% (bursty small-model load,\nfaster than nvidia-smi's poll interval)\nPower ~5.3-5.8W | VRAM 989 MiB\nReplays since reset: 0\nIRQ44: 278,335 since boot -> CPU6", fillcolor="#e5e7eb"];
+
+  GPU1 [label="GPU1 — GTX 1060 6GB  (04:00.0)\nGen2 x16 current / Gen2 x16 negotiated max\n(device+host both support Gen3 -- persistent cap)\nTx ~62,207 KB/s | Rx ~74,169 KB/s\nUtil 74-80% (sustained decode load)\nPower ~83-90W | VRAM 2975 MiB\nReplays since reset: 0\nIRQ43: 137,971 since boot -> CPU5", fillcolor="#fde3c8", color="#d97706"];
+
+  context [label="Context: AHCI ~1.99M intr/boot\neno1 ~1.95M intr/boot\n(GPUs are quiet interrupt sources\nby comparison)", fillcolor="#e5e7eb"];
+
+  gpu1cap [label="GPU1 Gen2 cap observed under BOTH\nidle and active load this session\n-> persistent slot/motherboard\nnegotiation limit, not a power state\nNot a bottleneck today: ~70 MB/s measured\n<< Gen2 x16's ~8 GB/s ceiling", shape=note, fillcolor="#fff9c4", color="#ca8a04"];
+
+  clean [label="0 PCIe replays since reset on both GPUs\nNo AER/PCIe errors in dmesg\nLinks electrically clean", shape=note, fillcolor="#dcfce7", color="#16a34a"];
+
+  PCIeRootComplex -> GPU0;
+  PCIeRootComplex -> GPU1;
+  GPU1 -> gpu1cap [style=dashed, arrowhead=none];
+  PCIeRootComplex -> context [style=dashed, arrowhead=none];
+  PCIeRootComplex -> clean [style=dashed, arrowhead=none];
+}

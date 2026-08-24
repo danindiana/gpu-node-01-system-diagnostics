@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="gpu0" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde3c8"/>
+      <stop offset="100%" stop-color="#fbbf6d"/>
+    </linearGradient>
+    <linearGradient id="gpu1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="200" rx="18" fill="url(#bg)"/>
+
+  <!-- circuit trace lattice, subtle -->
+  <g stroke="#334155" stroke-width="1.5" fill="none" opacity="0.6">
+    <path d="M20 40 H120 V70 H180"/>
+    <path d="M20 160 H100 V130 H160"/>
+    <path d="M780 40 H700 V70 H640"/>
+    <path d="M780 160 H720 V130 H660"/>
+    <circle cx="120" cy="40" r="3" fill="#475569"/>
+    <circle cx="180" cy="70" r="3" fill="#475569"/>
+    <circle cx="100" cy="160" r="3" fill="#475569"/>
+    <circle cx="700" cy="40" r="3" fill="#475569"/>
+    <circle cx="640" cy="70" r="3" fill="#475569"/>
+    <circle cx="720" cy="160" r="3" fill="#475569"/>
+  </g>
+
+  <!-- root complex hub -->
+  <rect x="370" y="88" width="60" height="24" rx="6" fill="#e2e8f0"/>
+  <text x="400" y="104" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#0f172a" font-weight="600">PCIe</text>
+
+  <!-- lanes -->
+  <g stroke="#64748b" stroke-width="2.5" fill="none">
+    <path d="M370 100 H260"/>
+    <path d="M430 100 H540"/>
+  </g>
+  <g stroke="#94a3b8" stroke-width="1" fill="none" opacity="0.8">
+    <path d="M370 94 H260"/>
+    <path d="M370 106 H260"/>
+    <path d="M430 94 H540"/>
+    <path d="M430 106 H540"/>
+  </g>
+
+  <!-- GPU0 die -->
+  <rect x="195" y="70" width="65" height="60" rx="8" fill="url(#gpu0)" stroke="#d97706" stroke-width="2"/>
+  <text x="227" y="105" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#7c2d12" font-weight="700">GPU0</text>
+
+  <!-- GPU1 die -->
+  <rect x="540" y="70" width="65" height="60" rx="8" fill="url(#gpu1)" stroke="#2563eb" stroke-width="2"/>
+  <text x="572" y="105" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1e3a8a" font-weight="700">GPU1</text>
+
+  <!-- wordmark -->
+  <text x="400" y="45" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#f8fafc" font-weight="700" letter-spacing="1">gpu-node-01</text>
+  <text x="400" y="165" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8" letter-spacing="3">SYSTEM DIAGNOSTICS REPORT</text>
+</svg>

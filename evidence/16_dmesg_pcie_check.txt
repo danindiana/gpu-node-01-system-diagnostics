@@ -1,0 +1,4 @@
+[    0.472301] acpi PNP0A08:00: _OSC: platform does not support [AER PCIeCapability LTR DPC]
+[    0.472386] acpi PNP0A08:00: _OSC: OS requested [PCIeHotplug SHPCHotplug PME AER PCIeCapability LTR DPC]
+[    0.479106] acpi PNP0A08:01: _OSC: platform does not support [AER PCIeCapability LTR DPC]
+[    0.479188] acpi PNP0A08:01: _OSC: OS requested [PCIeHotplug SHPCHotplug PME AER PCIeCapability LTR DPC]

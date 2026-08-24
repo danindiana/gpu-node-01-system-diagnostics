@@ -1,0 +1,23 @@
+digraph StorageFilesystemLayout {
+  rankdir=TB;
+  fontname="Helvetica";
+  fontsize=20;
+  labelloc="t";
+  label="gpu-node-01 — Storage & Filesystem Layout (2026-08-24)";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#f5f5f5", color="#888888"];
+  edge [fontname="Helvetica", fontsize=10];
+
+  sdb [label="sdb — Crucial MX500 500GB\nSMART: PASSED, 90% life remaining", fillcolor="#dcfce7", color="#16a34a"];
+  sda [label="sda — Crucial BX100 250GB\nSMART: PASSED, 90% life remaining", fillcolor="#dcfce7", color="#16a34a"];
+
+  sdb2 [label="sdb2 (ext4)\n/  (root)\n457G total, 241G used, 193G avail (56%)", fillcolor="#e5e7eb"];
+  sdb1 [label="sdb1 (vfat)\n/boot/efi\n1.1G total, 6.2M used", fillcolor="#e5e7eb"];
+  sda1 [label="sda1 (ext4)\n/mnt/extra250\n229G total, 19G used, 210G avail (9%)", fillcolor="#e5e7eb"];
+
+  note [label="No LVM / no RAID --\nsimple direct partition-to-mount\nmapping across 2 physical SSDs", shape=note, fillcolor="#fff9c4", color="#ca8a04"];
+
+  sdb -> sdb2;
+  sdb -> sdb1;
+  sda -> sda1;
+  sdb2 -> note [style=dashed, arrowhead=none];
+}

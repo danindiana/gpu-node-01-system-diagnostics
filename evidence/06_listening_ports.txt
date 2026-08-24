@@ -1,0 +1,45 @@
+Netid State  Recv-Q Send-Q                               Local Address:Port  Peer Address:PortProcess                                  
+udp   UNCONN 0      0                                       127.0.0.54:53         0.0.0.0:*                                            
+udp   UNCONN 0      0                                    127.0.0.53%lo:53         0.0.0.0:*                                            
+udp   UNCONN 0      0                                       172.19.0.1:123        0.0.0.0:*                                            
+udp   UNCONN 0      0                                       172.18.0.1:123        0.0.0.0:*                                            
+udp   UNCONN 0      0                                    192.0.2.10:123        0.0.0.0:*                                            
+udp   UNCONN 0      0                                        127.0.0.1:123        0.0.0.0:*                                            
+udp   UNCONN 0      0                                          0.0.0.0:123        0.0.0.0:*                                            
+udp   UNCONN 0      0                                                *:52657            *:*                                            
+udp   UNCONN 0      0                                                *:59769            *:*                                            
+udp   UNCONN 0      0                                                *:60649            *:*                                            
+udp   UNCONN 0      0          [fe80::2418:6cff:fe3c:58c9]%veth7ce5e4c:123           [::]:*                                            
+udp   UNCONN 0      0      [fe80::207f:40ff:fe38:e42d]%br-b736e6cb30b7:123           [::]:*                                            
+udp   UNCONN 0      0           [fe80::49e:9cff:fe83:a260]%vethedfb737:123           [::]:*                                            
+udp   UNCONN 0      0      [fe80::dc9b:e9ff:fe92:d767]%br-ef5db86d1ce5:123           [::]:*                                            
+udp   UNCONN 0      0        [2001:db8::1]:123           [::]:*                                            
+udp   UNCONN 0      0        [2001:db8::2]:123           [::]:*                                            
+udp   UNCONN 0      0                 [fe80::92b1:1cff:fe63:331b]%eno1:123           [::]:*                                            
+udp   UNCONN 0      0                                            [::1]:123           [::]:*                                            
+udp   UNCONN 0      0                                             [::]:123           [::]:*                                            
+udp   UNCONN 0      0                                                *:34728            *:*                                            
+tcp   LISTEN 0      4096                                     127.0.0.1:11436      0.0.0.0:*    users:(("ollama",pid=18622,fd=4))       
+tcp   LISTEN 0      4096                                     127.0.0.1:11435      0.0.0.0:*    users:(("ollama",pid=18575,fd=4))       
+tcp   LISTEN 0      5                                          0.0.0.0:44321      0.0.0.0:*                                            
+tcp   LISTEN 0      128                                        0.0.0.0:44322      0.0.0.0:*                                            
+tcp   LISTEN 0      128                                        0.0.0.0:44323      0.0.0.0:*                                            
+tcp   LISTEN 0      5                                          0.0.0.0:8686       0.0.0.0:*    users:(("python",pid=3191,fd=3))        
+tcp   LISTEN 0      512                                      127.0.0.1:42537      0.0.0.0:*    users:(("llama-server",pid=57495,fd=32))
+tcp   LISTEN 0      4096                                 127.0.0.53%lo:53         0.0.0.0:*                                            
+tcp   LISTEN 0      4096                                       0.0.0.0:22         0.0.0.0:*                                            
+tcp   LISTEN 0      511                                        0.0.0.0:80         0.0.0.0:*                                            
+tcp   LISTEN 0      511                                        0.0.0.0:443        0.0.0.0:*                                            
+tcp   LISTEN 0      4096                                     127.0.0.1:7474       0.0.0.0:*                                            
+tcp   LISTEN 0      4096                                     127.0.0.1:7687       0.0.0.0:*                                            
+tcp   LISTEN 0      4096                                     127.0.0.1:8080       0.0.0.0:*                                            
+tcp   LISTEN 0      5                                          0.0.0.0:4330       0.0.0.0:*                                            
+tcp   LISTEN 0      4096                                 192.0.2.10:8080       0.0.0.0:*                                            
+tcp   LISTEN 0      4096                                    127.0.0.54:53         0.0.0.0:*                                            
+tcp   LISTEN 0      4096                                     127.0.0.1:20241      0.0.0.0:*                                            
+tcp   LISTEN 0      4096                                             *:11434            *:*                                            
+tcp   LISTEN 0      5                                             [::]:44321         [::]:*                                            
+tcp   LISTEN 0      128                                           [::]:44322         [::]:*                                            
+tcp   LISTEN 0      128                                           [::]:44323         [::]:*                                            
+tcp   LISTEN 0      4096                                          [::]:22            [::]:*                                            
+tcp   LISTEN 0      5                                             [::]:4330          [::]:*                                            

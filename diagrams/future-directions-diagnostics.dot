@@ -1,0 +1,24 @@
+digraph FutureDirectionsDiagnostics {
+  rankdir=LR;
+  fontname="Helvetica";
+  fontsize=20;
+  labelloc="t";
+  label="gpu-node-01 — PCIe/GPU/IO Diagnostics: Recommended Next Steps";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#f5f5f5", color="#888888"];
+  edge [fontname="Helvetica", fontsize=10];
+
+  current [label="Current state:\npoint-in-time snapshots only\n(nvidia-smi, /proc/interrupts,\niostat -- no continuous history)", fillcolor="#fde3c8", color="#d97706", shape=box3d];
+
+  step1 [label="1. Continuous nvidia-smi dmon\nlogging via systemd timer,\nnot just point-in-time snapshots", fillcolor="#dbeafe", color="#2563eb"];
+  step2 [label="2. Resolve GPU1's Gen2-vs-Gen3\ncap: check BIOS PCIe gen /\nslot bifurcation setting", fillcolor="#fde3c8", color="#d97706"];
+  step3 [label="3. PCIe AER monitoring via\nsysfs (aer_dev_correctable\ncounters) or a dmesg watch", fillcolor="#dbeafe", color="#2563eb"];
+  step4 [label="4. Consider DCGM exporter /\nnvidia_gpu_exporter if a\nPrometheus stack exists\n(currently: none found)", fillcolor="#e5e7eb"];
+  step5 [label="5. Consolidate the 3 ollama\ninstances: decide if the 2\nmanual ones should become\nsystemd units too", fillcolor="#fee2e2", color="#dc2626"];
+
+  sibling [label="6. sysstat/iostat cron logging\nALREADY EXISTS for disk --\nextend it rather than\nreinventing disk telemetry", fillcolor="#dcfce7", color="#16a34a"];
+
+  end [label="Target state:\ncontinuous PCIe/GPU/IRQ\ntelemetry retained and\nqueryable over time", fillcolor="#dcfce7", color="#16a34a", shape=box3d];
+
+  current -> step1 -> step2 -> step3 -> step4 -> step5 -> end;
+  current -> sibling [style=dashed];
+}

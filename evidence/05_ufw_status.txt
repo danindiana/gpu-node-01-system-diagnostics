@@ -1,0 +1,39 @@
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), deny (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    192.0.2.0/24             # SSH from LAN
+Anywhere                   ALLOW IN    127.0.0.1                  # Localhost traffic
+Anywhere                   ALLOW IN    172.17.0.0/16              # Docker bridge network
+Anywhere                   ALLOW IN    172.18.0.0/16              # Docker custom network
+68/udp                     ALLOW IN    192.0.2.1              # DHCP from gateway
+5353/udp                   ALLOW IN    192.0.2.0/24             # mDNS from LAN
+80/tcp                     ALLOW IN    Anywhere                  
+443/tcp                    ALLOW IN    Anywhere                  
+631/tcp                    DENY IN     Anywhere                   # Block remote CUPS
+631/udp                    DENY IN     Anywhere                   # Block remote CUPS
+8080                       ALLOW IN    192.0.2.0/24             # OpenWebUI from LAN
+11434/tcp                  ALLOW IN    192.0.2.0/24             # Ollama from LAN
+Anywhere                   DENY IN     2.148.140.233             
+Anywhere                   DENY IN     200.98.196.212            
+Anywhere                   DENY IN     128.138.140.44            
+Anywhere                   DENY IN     172.235.60.8              
+Anywhere                   DENY IN     51.81.226.229             
+Anywhere                   DENY IN     68.188.243.174            
+Anywhere                   DENY IN     146.172.100.50            
+Anywhere                   DENY IN     164.67.62.194             
+Anywhere                   DENY IN     59.61.64.227              
+Anywhere                   DENY IN     64.239.109.1              
+8686/tcp                   ALLOW IN    192.0.2.0/24             # CosmosGL dashboard (Lobster Graph) from LAN
+Anywhere (v6)              ALLOW IN    ::1                        # Localhost IPv6 traffic
+80/tcp (v6)                ALLOW IN    Anywhere (v6)             
+443/tcp (v6)               ALLOW IN    Anywhere (v6)             
+
+123/udp                    ALLOW OUT   Anywhere                  
+128.138.140.44             DENY OUT    Anywhere                  
+2.148.140.233              DENY OUT    Anywhere                  
+123/udp (v6)               ALLOW OUT   Anywhere (v6)             
+

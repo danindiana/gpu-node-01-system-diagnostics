@@ -1,0 +1,65 @@
+digraph ServiceDependencyMap {
+  rankdir=TB;
+  fontname="Helvetica";
+  fontsize=20;
+  labelloc="t";
+  label="gpu-node-01 — Running Services Map (2026-08-24)";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#f5f5f5", color="#888888"];
+  edge [fontname="Helvetica", fontsize=10];
+
+  host [label="gpu-node-01", shape=ellipse, fillcolor="#e5e7eb"];
+
+  subgraph cluster_security {
+    label="Security"; style="rounded"; color="#777777";
+    ssh [label="ssh.service", fillcolor="#dbeafe", color="#2563eb"];
+    fail2ban [label="fail2ban.service\n4 jails active", fillcolor="#dbeafe", color="#2563eb"];
+    clamav [label="clamav-daemon.service", fillcolor="#dbeafe", color="#2563eb"];
+  }
+
+  subgraph cluster_web {
+    label="Web / Ingress"; style="rounded"; color="#777777";
+    nginx [label="nginx.service", fillcolor="#dcfce7", color="#16a34a"];
+    cloudflared [label="cloudflared.service", fillcolor="#dcfce7", color="#16a34a"];
+  }
+
+  subgraph cluster_containers {
+    label="Containers"; style="rounded"; color="#777777";
+    docker [label="docker.service +\ncontainerd.service", fillcolor="#e5e7eb"];
+    openwebui [label="openwebui container", fillcolor="#e0e7ff", color="#4338ca"];
+    neo4j [label="paper-processor-neo4j\n.service", fillcolor="#e0e7ff", color="#4338ca"];
+  }
+
+  subgraph cluster_ai {
+    label="AI Serving"; style="rounded"; color="#777777";
+    ollama_sys [label="ollama.service\n(systemd, idle)", fillcolor="#dbeafe", color="#2563eb"];
+    ollama_manual [label="2x manual\nollama serve\n(unmanaged)", fillcolor="#fee2e2", color="#dc2626"];
+  }
+
+  subgraph cluster_monitor {
+    label="Monitoring"; style="rounded"; color="#777777";
+    pcp [label="pmcd + pmlogger +\npmlogger_farm + pmproxy", fillcolor="#e5e7eb"];
+    atop [label="atop.service", fillcolor="#e5e7eb"];
+    vnstat [label="vnstat.service", fillcolor="#e5e7eb"];
+    smart [label="smartmontools.service", fillcolor="#e5e7eb"];
+  }
+
+  subgraph cluster_misc {
+    label="Misc / OS"; style="rounded"; color="#777777";
+    fwupd [label="fwupd.service", fillcolor="#e5e7eb"];
+    kerneloops [label="kerneloops.service", fillcolor="#e5e7eb"];
+    ntpsec [label="ntpsec.service", fillcolor="#e5e7eb"];
+    upower [label="upower.service", fillcolor="#e5e7eb"];
+    cosmos [label="cosmos-dashboard\n.service (CosmosGL)", fillcolor="#e5e7eb"];
+    nvpersist [label="nvidia-persistenced\n.service", fillcolor="#e5e7eb"];
+  }
+
+  host -> ssh; host -> fail2ban; host -> clamav;
+  host -> nginx; host -> cloudflared;
+  host -> docker; docker -> openwebui; docker -> neo4j;
+  host -> ollama_sys; host -> ollama_manual;
+  host -> pcp; host -> atop; host -> vnstat; host -> smart;
+  host -> fwupd; host -> kerneloops; host -> ntpsec; host -> upower; host -> cosmos; host -> nvpersist;
+
+  fail2ban -> ssh [label="protects", style=dashed];
+  fail2ban -> nginx [label="protects", style=dashed];
+}

@@ -1,0 +1,30 @@
+digraph SecurityPostureOverview {
+  rankdir=TB;
+  fontname="Helvetica";
+  fontsize=20;
+  labelloc="t";
+  label="gpu-node-01 — Security Posture Overview (2026-08-24)";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#f5f5f5", color="#888888"];
+  edge [fontname="Helvetica", fontsize=10];
+
+  internet [label="Internet", shape=ellipse, fillcolor="#e5e7eb"];
+
+  ufw [label="ufw firewall\nDefault: deny incoming\n80/443 public, 22/8080/8686/11434\nLAN-scoped, 10 IP denylist entries", fillcolor="#dbeafe", color="#2563eb"];
+
+  fail2ban [label="fail2ban\n4 jails: sshd, nginx-http-auth,\nnginx-botsearch, nginx-bad-request\nStatus: active", fillcolor="#dbeafe", color="#2563eb"];
+
+  ssh [label="SSH hardening\nkey-only auth, PermitRootLogin no\nMaxAuthTries 3, X11Forwarding no", fillcolor="#dcfce7", color="#16a34a"];
+
+  sudo [label="sudo\nAll activity this week traced to\nknown scripts + Lynis' own scan\nNo anomalies", fillcolor="#dcfce7", color="#16a34a"];
+
+  lynis [label="Lynis automated audit\nHardening index: 69/100\n0 warnings, 48 low-priority\nsuggestions (runs via cron)", fillcolor="#e5e7eb"];
+
+  gap [label="Open gap: Ollama API (11434)\nhas no built-in auth\n(LAN-only, accepted trade-off)", shape=note, fillcolor="#fff9c4", color="#ca8a04"];
+
+  internet -> ufw [label="all inbound"];
+  ufw -> ssh [label="22/tcp, LAN only"];
+  ufw -> fail2ban [style=dashed, arrowhead=none];
+  ssh -> sudo;
+  ufw -> lynis [style=dashed, arrowhead=none];
+  ufw -> gap [style=dashed, arrowhead=none];
+}

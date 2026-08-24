@@ -1,0 +1,100 @@
+Aug 24 10:45:01 gpu-node-01 CRON[206364]: (user) CMD (/home/user/programs/paper_proc/scripts/gpu_temp_check.sh >/dev/null 2>&1)
+Aug 24 10:45:01 gpu-node-01 CRON[206365]: (user) CMD (~/duckdns/duck.sh >/dev/null 2>&1)
+Aug 24 10:45:01 gpu-node-01 CRON[206360]: pam_unix(cron:session): session closed for user root
+Aug 24 10:45:01 gpu-node-01 CRON[206361]: pam_unix(cron:session): session closed for user user
+Aug 24 10:45:03 gpu-node-01 CRON[206362]: pam_unix(cron:session): session closed for user user
+Aug 24 10:45:28 gpu-node-01 kernel: [UFW BLOCK] IN=eno1 OUT= MAC=01:00:5e:00:00:01:ec:c3:02:30:b9:d1:08:00 SRC=192.0.2.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0xC0 TTL=1 ID=16005 DF PROTO=2 
+Aug 24 10:46:59 gpu-node-01 systemd[1]: Starting fwupd-refresh.service - Refresh fwupd metadata and update motd...
+Aug 24 10:47:00 gpu-node-01 fwupdmgr[206504]: Updating lvfs
+Aug 24 10:47:00 gpu-node-01 fwupdmgr[206504]: Successfully downloaded new metadata:
+Aug 24 10:47:00 gpu-node-01 fwupdmgr[206504]:  • 2 devices are updatable
+Aug 24 10:47:00 gpu-node-01 fwupdmgr[206504]:  • 0 devices are supported in the enabled remotes (an update has been published)
+Aug 24 10:47:00 gpu-node-01 systemd[1]: fwupd-refresh.service: Deactivated successfully.
+Aug 24 10:47:00 gpu-node-01 systemd[1]: Finished fwupd-refresh.service - Refresh fwupd metadata and update motd.
+Aug 24 10:47:34 gpu-node-01 kernel: [UFW BLOCK] IN=eno1 OUT= MAC=01:00:5e:00:00:01:ec:c3:02:30:b9:d1:08:00 SRC=192.0.2.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0xC0 TTL=1 ID=56359 DF PROTO=2 
+Aug 24 10:49:40 gpu-node-01 kernel: [UFW BLOCK] IN=eno1 OUT= MAC=01:00:5e:00:00:01:ec:c3:02:30:b9:d1:08:00 SRC=192.0.2.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0xC0 TTL=1 ID=43419 DF PROTO=2 
+Aug 24 10:50:01 gpu-node-01 CRON[206630]: pam_unix(cron:session): session opened for user user(uid=1000) by user(uid=0)
+Aug 24 10:50:01 gpu-node-01 CRON[206631]: pam_unix(cron:session): session opened for user user(uid=1000) by user(uid=0)
+Aug 24 10:50:01 gpu-node-01 systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+Aug 24 10:50:01 gpu-node-01 CRON[206633]: (user) CMD (~/duckdns/duck.sh >/dev/null 2>&1)
+Aug 24 10:50:01 gpu-node-01 CRON[206634]: (user) CMD (/home/user/programs/paper_proc/scripts/gpu_temp_check.sh >/dev/null 2>&1)
+Aug 24 10:50:01 gpu-node-01 systemd[1]: sysstat-collect.service: Deactivated successfully.
+Aug 24 10:50:01 gpu-node-01 systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+Aug 24 10:50:02 gpu-node-01 CRON[206630]: pam_unix(cron:session): session closed for user user
+Aug 24 10:50:06 gpu-node-01 CRON[206631]: pam_unix(cron:session): session closed for user user
+Aug 24 10:51:46 gpu-node-01 kernel: [UFW BLOCK] IN=eno1 OUT= MAC=01:00:5e:00:00:01:ec:c3:02:30:b9:d1:08:00 SRC=192.0.2.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0xC0 TTL=1 ID=26385 DF PROTO=2 
+Aug 24 10:53:51 gpu-node-01 kernel: [UFW BLOCK] IN=eno1 OUT= MAC=01:00:5e:00:00:01:ec:c3:02:30:b9:d1:08:00 SRC=192.0.2.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0xC0 TTL=1 ID=11494 DF PROTO=2 
+Aug 24 10:55:01 gpu-node-01 CRON[206944]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Aug 24 10:55:01 gpu-node-01 CRON[206947]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 24 10:55:01 gpu-node-01 CRON[206945]: pam_unix(cron:session): session opened for user user(uid=1000) by user(uid=0)
+Aug 24 10:55:01 gpu-node-01 CRON[206946]: pam_unix(cron:session): session opened for user user(uid=1000) by user(uid=0)
+Aug 24 10:55:01 gpu-node-01 CRON[206944]: pam_unix(cron:session): session closed for user root
+Aug 24 10:55:01 gpu-node-01 systemd[1]: Starting pmlogger_check.service - Check pmlogger instances are running...
+Aug 24 10:55:01 gpu-node-01 CRON[206950]: (user) CMD (~/duckdns/duck.sh >/dev/null 2>&1)
+Aug 24 10:55:01 gpu-node-01 CRON[206951]: (user) CMD (/home/user/programs/paper_proc/scripts/gpu_temp_check.sh >/dev/null 2>&1)
+Aug 24 10:55:01 gpu-node-01 systemd[1]: Started pmlogger_check.service - Check pmlogger instances are running.
+Aug 24 10:55:01 gpu-node-01 CRON[206945]: pam_unix(cron:session): session closed for user user
+Aug 24 10:55:02 gpu-node-01 systemd[1]: pmlogger_check.service: Deactivated successfully.
+Aug 24 10:55:06 gpu-node-01 CRON[206946]: pam_unix(cron:session): session closed for user user
+Aug 24 10:55:40 gpu-node-01 sshd[207610]: Connection from 192.0.2.20 port 46816 on 192.0.2.10 port 22 rdomain ""
+Aug 24 10:55:40 gpu-node-01 systemd[1]: Starting pmlogger_farm_check.service - Check and migrate non-primary pmlogger farm instances...
+Aug 24 10:55:40 gpu-node-01 systemd[1]: Started pmlogger_farm_check.service - Check and migrate non-primary pmlogger farm instances.
+Aug 24 10:55:40 gpu-node-01 sshd[207610]: Accepted key ED25519 SHA256:[redacted] found at /home/user/.ssh/authorized_keys:1
+Aug 24 10:55:40 gpu-node-01 sshd[207610]: Postponed publickey for user from 192.0.2.20 port 46816 ssh2 [preauth]
+Aug 24 10:55:40 gpu-node-01 sshd[207610]: Accepted key ED25519 SHA256:[redacted] found at /home/user/.ssh/authorized_keys:1
+Aug 24 10:55:40 gpu-node-01 sshd[207610]: Accepted publickey for user from 192.0.2.20 port 46816 ssh2: ED25519 SHA256:[redacted]
+Aug 24 10:55:40 gpu-node-01 sshd[207610]: pam_unix(sshd:session): session opened for user user(uid=1000) by user(uid=0)
+Aug 24 10:55:40 gpu-node-01 systemd-logind[742]: New session 739 of user user.
+Aug 24 10:55:40 gpu-node-01 systemd[1]: Started session-739.scope - Session 739 of User user.
+Aug 24 10:55:40 gpu-node-01 systemd[1]: pmlogger_farm_check.service: Deactivated successfully.
+Aug 24 10:55:40 gpu-node-01 sshd[207610]: User child is on pid 207756
+Aug 24 10:55:40 gpu-node-01 sshd[207756]: Starting session: shell on pts/0 for user from 192.0.2.20 port 46816 id 0
+Aug 24 10:55:58 gpu-node-01 kernel: [UFW BLOCK] IN=eno1 OUT= MAC=01:00:5e:00:00:01:ec:c3:02:30:b9:d1:08:00 SRC=192.0.2.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0xC0 TTL=1 ID=3425 DF PROTO=2 
+Aug 24 10:58:04 gpu-node-01 kernel: [UFW BLOCK] IN=eno1 OUT= MAC=01:00:5e:00:00:01:ec:c3:02:30:b9:d1:08:00 SRC=192.0.2.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0xC0 TTL=1 ID=48194 DF PROTO=2 
+Aug 24 11:00:01 gpu-node-01 CRON[208523]: pam_unix(cron:session): session opened for user user(uid=1000) by user(uid=0)
+Aug 24 11:00:01 gpu-node-01 CRON[208524]: pam_unix(cron:session): session opened for user user(uid=1000) by user(uid=0)
+Aug 24 11:00:01 gpu-node-01 systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+Aug 24 11:00:01 gpu-node-01 CRON[208526]: (user) CMD (/home/user/programs/paper_proc/scripts/gpu_temp_check.sh >/dev/null 2>&1)
+Aug 24 11:00:01 gpu-node-01 CRON[208527]: (user) CMD (~/duckdns/duck.sh >/dev/null 2>&1)
+Aug 24 11:00:01 gpu-node-01 systemd[1]: sysstat-collect.service: Deactivated successfully.
+Aug 24 11:00:01 gpu-node-01 systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+Aug 24 11:00:01 gpu-node-01 CRON[208523]: pam_unix(cron:session): session closed for user user
+Aug 24 11:00:03 gpu-node-01 CRON[208524]: pam_unix(cron:session): session closed for user user
+Aug 24 11:00:10 gpu-node-01 kernel: [UFW BLOCK] IN=eno1 OUT= MAC=01:00:5e:00:00:01:ec:c3:02:30:b9:d1:08:00 SRC=192.0.2.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0xC0 TTL=1 ID=18406 DF PROTO=2 
+Aug 24 11:02:16 gpu-node-01 kernel: [UFW BLOCK] IN=eno1 OUT= MAC=01:00:5e:00:00:01:ec:c3:02:30:b9:d1:08:00 SRC=192.0.2.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0xC0 TTL=1 ID=35061 DF PROTO=2 
+Aug 24 11:04:21 gpu-node-01 kernel: [UFW BLOCK] IN=eno1 OUT= MAC=01:00:5e:00:00:01:ec:c3:02:30:b9:d1:08:00 SRC=192.0.2.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0xC0 TTL=1 ID=14750 DF PROTO=2 
+Aug 24 11:04:25 gpu-node-01 sshd[207756]: Starting session: shell on pts/1 for user from 192.0.2.20 port 46816 id 1
+Aug 24 11:05:01 gpu-node-01 CRON[209483]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Aug 24 11:05:01 gpu-node-01 CRON[209485]: pam_unix(cron:session): session opened for user user(uid=1000) by user(uid=0)
+Aug 24 11:05:01 gpu-node-01 CRON[209484]: pam_unix(cron:session): session opened for user user(uid=1000) by user(uid=0)
+Aug 24 11:05:01 gpu-node-01 CRON[209486]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Aug 24 11:05:01 gpu-node-01 CRON[209487]: (user) CMD (~/duckdns/duck.sh >/dev/null 2>&1)
+Aug 24 11:05:01 gpu-node-01 CRON[209488]: (user) CMD (/home/user/programs/paper_proc/scripts/gpu_temp_check.sh >/dev/null 2>&1)
+Aug 24 11:05:01 gpu-node-01 CRON[209483]: pam_unix(cron:session): session closed for user root
+Aug 24 11:05:01 gpu-node-01 CRON[209484]: pam_unix(cron:session): session closed for user user
+Aug 24 11:05:02 gpu-node-01 CRON[209485]: pam_unix(cron:session): session closed for user user
+Aug 24 11:05:31 gpu-node-01 sudo[209958]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/ufw status verbose
+Aug 24 11:05:31 gpu-node-01 sudo[209958]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 24 11:05:31 gpu-node-01 sudo[209958]: pam_unix(sudo:session): session closed for user root
+Aug 24 11:05:48 gpu-node-01 sudo[210026]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/true
+Aug 24 11:05:48 gpu-node-01 sudo[210026]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 24 11:05:48 gpu-node-01 sudo[210026]: pam_unix(sudo:session): session closed for user root
+Aug 24 11:05:48 gpu-node-01 sudo[210028]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/grep -i warning\\[ /var/log/lynis-report.dat
+Aug 24 11:05:48 gpu-node-01 sudo[210028]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 24 11:05:48 gpu-node-01 sudo[210028]: pam_unix(sudo:session): session closed for user root
+Aug 24 11:05:48 gpu-node-01 sudo[210031]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/grep -ic suggestion\\[ /var/log/lynis-report.dat
+Aug 24 11:05:48 gpu-node-01 sudo[210031]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 24 11:05:48 gpu-node-01 sudo[210031]: pam_unix(sudo:session): session closed for user root
+Aug 24 11:05:48 gpu-node-01 sudo[210033]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/grep -i hardening_index /var/log/lynis-report.dat
+Aug 24 11:05:48 gpu-node-01 sudo[210033]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 24 11:05:48 gpu-node-01 sudo[210033]: pam_unix(sudo:session): session closed for user root
+Aug 24 11:06:16 gpu-node-01 sudo[210061]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+Aug 24 11:06:16 gpu-node-01 sudo[210061]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 24 11:06:16 gpu-node-01 sudo[210061]: pam_unix(sudo:session): session closed for user root
+Aug 24 11:06:18 gpu-node-01 sudo[210088]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/grep suggestion\\[ /var/log/lynis-report.dat
+Aug 24 11:06:18 gpu-node-01 sudo[210088]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 24 11:06:18 gpu-node-01 sudo[210088]: pam_unix(sudo:session): session closed for user root
+Aug 24 11:06:18 gpu-node-01 sudo[210092]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/grep -iE ^warning /var/log/lynis-report.dat
+Aug 24 11:06:18 gpu-node-01 sudo[210092]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 24 11:06:18 gpu-node-01 sudo[210092]: pam_unix(sudo:session): session closed for user root
+Aug 24 11:06:28 gpu-node-01 kernel: [UFW BLOCK] IN=eno1 OUT= MAC=01:00:5e:00:00:01:ec:c3:02:30:b9:d1:08:00 SRC=192.0.2.1 DST=224.0.0.1 LEN=36 TOS=0x00 PREC=0xC0 TTL=1 ID=15240 DF PROTO=2 

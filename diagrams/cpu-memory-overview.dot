@@ -1,0 +1,24 @@
+digraph CPUMemoryOverview {
+  rankdir=TB;
+  fontname="Helvetica";
+  fontsize=20;
+  labelloc="t";
+  label="gpu-node-01 — CPU & Memory Overview (2026-08-24)";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#f5f5f5", color="#888888"];
+  edge [fontname="Helvetica", fontsize=10];
+
+  CPU [label="Intel Xeon E5-1660 0 @ 3.30GHz\n6 cores / 12 threads (1 socket)", fillcolor="#e5e7eb"];
+
+  load [label="Load average\n5.11 (1m)  4.66 (5m)  4.60 (15m)\n~40-50% of 12 threads sustained", fillcolor="#fde3c8", color="#d97706"];
+
+  mem [label="Memory\n62 GiB total\n13 GiB used | 24 GiB free\n24 GiB buff/cache | 48 GiB available", fillcolor="#dcfce7", color="#16a34a"];
+
+  swap [label="Swap\n8 GiB total, 0 B used", fillcolor="#dcfce7", color="#16a34a"];
+
+  gpuwork [label="Primary CPU consumers:\nOllama serving processes,\nDocker containers, PCP monitoring", shape=note, fillcolor="#fff9c4", color="#ca8a04"];
+
+  CPU -> load;
+  CPU -> mem;
+  mem -> swap [label="0 swap pressure"];
+  load -> gpuwork [style=dashed, arrowhead=none];
+}

@@ -1,0 +1,2 @@
+Aug 17 21:23:35 gpu-node-01 sshd[3268]: Invalid user jeb from 192.0.2.20 port 59988
+Aug 17 21:23:35 gpu-node-01 sshd[3268]: Connection closed by invalid user jeb 192.0.2.20 port 59988 [preauth]

@@ -1,0 +1,25 @@
+digraph DataRates {
+  rankdir=LR;
+  fontname="Helvetica";
+  fontsize=20;
+  labelloc="t";
+  label="gpu-node-01 — Disk & Network Volume Since Boot (2026-08-24)";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#f5f5f5", color="#888888"];
+  edge [fontname="Helvetica", fontsize=10];
+
+  Uptime [label="Since boot\n22h55m\n(booted 2026-08-23 12:16:39 CDT)", shape=box3d, fillcolor="#fde3c8", color="#d97706"];
+
+  sda [label="sda\n(/mnt/extra250)", fillcolor="#dcfce7", color="#16a34a"];
+  sdb [label="sdb\n(/ root)", fillcolor="#dcfce7", color="#16a34a"];
+  eno1 [label="eno1\n(physical LAN)", fillcolor="#dcfce7", color="#16a34a"];
+  br1 [label="br-b736e6cb30b7\n(Docker bridge)", fillcolor="#e5e7eb"];
+  br2 [label="br-ef5db86d1ce5\n(Docker bridge)", fillcolor="#e5e7eb"];
+
+  Uptime -> sda [label="~20.0 MB read\n~12 KB write\n0.00% avg util"];
+  Uptime -> sdb [label="~18.7 GB read\n~14.3 GB write\n1.23% avg util"];
+  Uptime -> eno1 [label="3.66 GB RX / 1.18 GB TX\n~44 KB/s down, ~14 KB/s up\n0 errors / 0 drops"];
+  Uptime -> br1 [label="~780 MB TX (internal,\nhost<->container only)"];
+  Uptime -> br2 [label="~24 MB RX / ~2.35 MB TX"];
+
+  note [label="Figures cross-referenced verbatim\nfrom disk_and_net_report.md\n(this session, 2026-08-24 11:15 CDT)\n-- not re-run for this report", shape=note, fillcolor="#fff9c4", color="#ca8a04"];
+}

@@ -1,0 +1,24 @@
+digraph InterruptLandscape {
+  rankdir=LR;
+  fontname="Helvetica";
+  fontsize=20;
+  labelloc="t";
+  label="gpu-node-01 — Full Interrupt Landscape Since Boot (2026-08-24)";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#f5f5f5", color="#888888"];
+  edge [fontname="Helvetica", fontsize=10];
+
+  hub [label="/proc/interrupts\nsince boot", shape=box3d, fillcolor="#fde3c8", color="#d97706"];
+
+  ahci [label="AHCI (disk)\nIRQ40 -> CPU1\n1,991,382", fillcolor="#dcfce7", color="#16a34a", width=3];
+  eno1 [label="eno1 (NIC)\nIRQ41 -> CPU2\n1,945,656", fillcolor="#dcfce7", color="#16a34a", width=2.9];
+  gpu0 [label="GPU0 (P4000)\nIRQ44 -> CPU6\n278,335", fillcolor="#fde3c8", color="#d97706", width=1.2];
+  gpu1 [label="GPU1 (GTX1060)\nIRQ43 -> CPU5\n137,971", fillcolor="#fde3c8", color="#d97706", width=1.0];
+
+  note [label="Disk & network interrupt volume\nis ~7-14x higher than either GPU\n-- this is primarily a storage/\nnetwork-serving box, GPU inference\nis one workload among several", shape=note, fillcolor="#fff9c4", color="#ca8a04"];
+
+  hub -> ahci;
+  hub -> eno1;
+  hub -> gpu0;
+  hub -> gpu1;
+  hub -> note [style=dashed, arrowhead=none];
+}

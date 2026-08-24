@@ -1,0 +1,50 @@
+digraph SystemArchitecture {
+  rankdir=TB;
+  fontname="Helvetica";
+  fontsize=20;
+  labelloc="t";
+  label="gpu-node-01 — PCIe / GPU / Disk / Network Topology (2026-08-24)";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#f5f5f5", color="#888888"];
+  edge [fontname="Helvetica", fontsize=10];
+
+  subgraph cluster_host {
+    label="gpu-node-01 (Ubuntu, kernel 6.17.0-14-generic)";
+    style="rounded";
+    color="#555555";
+
+    CPU [label="CPU\n(root complex owner)", fillcolor="#e5e7eb"];
+    PCIeBus [label="PCIe Root Complex", fillcolor="#e5e7eb"];
+
+    GPU0 [label="GPU0 — Quadro P4000\n03:00.0\n278,335 IRQs since boot", fillcolor="#fde3c8", color="#d97706"];
+    GPU1 [label="GPU1 — GTX 1060 6GB\n04:00.0\n137,971 IRQs since boot", fillcolor="#fde3c8", color="#d97706"];
+
+    AHCI [label="AHCI SATA controller\n00:1f.2\n1,991,382 IRQs since boot", fillcolor="#e5e7eb"];
+    sda [label="sda — Crucial BX100 250GB\n/mnt/extra250\nSMART: PASSED", fillcolor="#dcfce7", color="#16a34a"];
+    sdb [label="sdb — Crucial MX500 500GB\n/ (root)\nSMART: PASSED", fillcolor="#dcfce7", color="#16a34a"];
+
+    eno1 [label="eno1 (physical NIC)\n192.0.2.10\n1,945,656 IRQs since boot\n0 errors / 0 drops", fillcolor="#dcfce7", color="#16a34a"];
+
+    subgraph cluster_docker {
+      label="Docker (custom bridge networks)";
+      style="rounded";
+      color="#777777";
+      br1 [label="br-b736e6cb30b7\n172.19.0.0/16", fillcolor="#e5e7eb"];
+      br2 [label="br-ef5db86d1ce5\n172.18.0.0/16", fillcolor="#e5e7eb"];
+      docker0 [label="docker0 (default bridge)\nunused — 0 bytes", fillcolor="#e5e7eb"];
+    }
+  }
+
+  LAN [label="LAN\n192.0.2.0/24", shape=ellipse, fillcolor="#e5e7eb"];
+
+  CPU -> PCIeBus [label="root complex"];
+  PCIeBus -> GPU0 [label="Gen1 x16 current\nGen3 x16 max\nIRQ44 -> CPU6"];
+  PCIeBus -> GPU1 [label="Gen2 x16 current\nGen2 x16 max (capped)\nIRQ43 -> CPU5"];
+  PCIeBus -> AHCI [label="IRQ40 -> CPU1"];
+  AHCI -> sda;
+  AHCI -> sdb;
+  CPU -> eno1 [label="IRQ41 -> CPU2"];
+  eno1 -> LAN;
+  CPU -> br1;
+  CPU -> br2;
+  CPU -> docker0;
+}

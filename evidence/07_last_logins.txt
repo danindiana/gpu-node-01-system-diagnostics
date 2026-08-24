@@ -1,0 +1,22 @@
+user    pts/1        192.0.2.20     Mon Aug 24 11:04   still logged in
+user    pts/0        192.0.2.20     Mon Aug 24 10:55   still logged in
+user    pts/3        192.0.2.20     Sun Aug 23 17:11 - 17:44  (00:32)
+user    pts/2        192.0.2.20     Sun Aug 23 15:19 - 17:44  (02:25)
+user    pts/1        192.0.2.20     Sun Aug 23 12:35 - 17:44  (05:09)
+user    pts/0        192.0.2.20     Sun Aug 23 12:17 - 06:13  (17:55)
+reboot   system boot  6.17.0-14-generi Sun Aug 23 12:16   still running
+user    pts/2        192.0.2.20     Sat Aug 22 21:55 - 21:57  (00:02)
+user    pts/2        192.0.2.20     Sat Aug 22 21:14 - 21:38  (00:23)
+user    pts/2        192.0.2.20     Sat Aug 22 21:12 - 21:14  (00:02)
+user    pts/1        192.0.2.20     Sat Aug 22 21:04 - 22:04  (01:00)
+user    pts/0        192.0.2.20     Sat Aug 22 21:03 - 22:04  (01:01)
+user    pts/0        192.0.2.20     Sat Aug 22 18:00 - 18:01  (00:01)
+user    pts/0        192.0.2.20     Thu Aug 20 16:38 - 23:26  (06:47)
+user    pts/0        192.0.2.20     Thu Aug 20 12:14 - 12:23  (00:08)
+user    pts/0        192.0.2.20     Wed Aug 19 15:52 - 16:03  (00:11)
+user    pts/1        192.0.2.20     Wed Aug 19 14:21 - 16:03  (01:42)
+user    pts/0        192.0.2.20     Wed Aug 19 12:22 - 15:02  (02:39)
+user    pts/0        192.0.2.20     Wed Aug 19 01:42 - 01:43  (00:00)
+user    pts/3        192.0.2.20     Wed Aug 19 01:36 - 01:37  (00:00)
+
+wtmp begins Sat Nov  1 02:13:53 2025

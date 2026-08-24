@@ -1,0 +1,594 @@
+Aug 17 21:31:22 gpu-node-01 sudo[5258]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/apt update
+Aug 17 21:31:22 gpu-node-01 sudo[5258]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 21:31:33 gpu-node-01 sudo[5258]: pam_unix(sudo:session): session closed for user root
+Aug 17 21:31:36 gpu-node-01 sudo[5746]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/apt upgrade
+Aug 17 21:31:36 gpu-node-01 sudo[5746]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 21:37:31 gpu-node-01 sudo[5746]: pam_unix(sudo:session): session closed for user root
+Aug 17 21:38:14 gpu-node-01 sudo[38659]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/rm -rf /usr/local/lib/ollama
+Aug 17 21:38:14 gpu-node-01 sudo[38659]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 21:38:14 gpu-node-01 sudo[38659]: pam_unix(sudo:session): session closed for user root
+Aug 17 21:38:14 gpu-node-01 sudo[38662]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/install -o0 -g0 -m755 -d /usr/local/bin
+Aug 17 21:38:14 gpu-node-01 sudo[38662]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 21:38:14 gpu-node-01 sudo[38662]: pam_unix(sudo:session): session closed for user root
+Aug 17 21:38:14 gpu-node-01 sudo[38665]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/install -o0 -g0 -m755 -d /usr/local/lib/ollama
+Aug 17 21:38:14 gpu-node-01 sudo[38665]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 21:38:14 gpu-node-01 sudo[38665]: pam_unix(sudo:session): session closed for user root
+Aug 17 21:38:14 gpu-node-01 sudo[38674]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/tar -xf - -C /usr/local
+Aug 17 21:38:14 gpu-node-01 sudo[38674]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 21:38:53 gpu-node-01 sudo[38674]: pam_unix(sudo:session): session closed for user root
+Aug 17 21:38:53 gpu-node-01 sudo[38821]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/sbin/usermod -a -G render ollama
+Aug 17 21:38:53 gpu-node-01 sudo[38821]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 21:38:53 gpu-node-01 sudo[38821]: pam_unix(sudo:session): session closed for user root
+Aug 17 21:38:53 gpu-node-01 sudo[38828]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/sbin/usermod -a -G video ollama
+Aug 17 21:38:53 gpu-node-01 sudo[38828]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 21:38:53 gpu-node-01 sudo[38828]: pam_unix(sudo:session): session closed for user root
+Aug 17 21:38:53 gpu-node-01 sudo[38835]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/sbin/usermod -a -G ollama user
+Aug 17 21:38:53 gpu-node-01 sudo[38835]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 21:38:53 gpu-node-01 sudo[38835]: pam_unix(sudo:session): session closed for user root
+Aug 17 21:38:53 gpu-node-01 sudo[38842]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/tee /etc/systemd/system/ollama.service
+Aug 17 21:38:53 gpu-node-01 sudo[38842]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 21:38:53 gpu-node-01 sudo[38842]: pam_unix(sudo:session): session closed for user root
+Aug 17 21:38:53 gpu-node-01 sudo[38847]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/systemctl daemon-reload
+Aug 17 21:38:53 gpu-node-01 sudo[38847]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 21:38:54 gpu-node-01 sudo[38847]: pam_unix(sudo:session): session closed for user root
+Aug 17 21:38:54 gpu-node-01 sudo[38904]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/systemctl enable ollama
+Aug 17 21:38:54 gpu-node-01 sudo[38904]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 21:38:56 gpu-node-01 sudo[38904]: pam_unix(sudo:session): session closed for user root
+Aug 17 21:38:56 gpu-node-01 sudo[38968]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/systemctl restart ollama
+Aug 17 21:38:56 gpu-node-01 sudo[38968]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 21:38:56 gpu-node-01 sudo[38968]: pam_unix(sudo:session): session closed for user root
+Aug 17 21:53:32 gpu-node-01 sudo[42765]:    user : TTY=pts/1 ; PWD=/home/user ; USER=root ; COMMAND=/usr/sbin/reboot
+Aug 17 21:53:32 gpu-node-01 sudo[42765]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 21:53:32 gpu-node-01 sudo[42765]: pam_unix(sudo:session): session closed for user root
+Aug 17 21:54:57 gpu-node-01 sudo[3335]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/apt update
+Aug 17 21:54:57 gpu-node-01 sudo[3335]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 21:55:02 gpu-node-01 sudo[3335]: pam_unix(sudo:session): session closed for user root
+Aug 17 21:55:04 gpu-node-01 sudo[4328]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/apt upgrade
+Aug 17 21:55:04 gpu-node-01 sudo[4328]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 21:55:05 gpu-node-01 sudo[4328]: pam_unix(sudo:session): session closed for user root
+Aug 17 21:55:08 gpu-node-01 sudo[4355]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/apt autoremove
+Aug 17 21:55:08 gpu-node-01 sudo[4355]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 21:55:14 gpu-node-01 sudo[4355]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:05:43 gpu-node-01 sudo[10807]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/cat /etc/ssh/sshd_config
+Aug 17 22:05:43 gpu-node-01 sudo[10807]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:05:43 gpu-node-01 sudo[10807]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:05:49 gpu-node-01 sudo[10818]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/fail2ban-client status
+Aug 17 22:05:49 gpu-node-01 sudo[10818]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:05:49 gpu-node-01 sudo[10818]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:05:49 gpu-node-01 sudo[10821]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/fail2ban-client status
+Aug 17 22:05:49 gpu-node-01 sudo[10821]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:05:49 gpu-node-01 sudo[10821]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:05:49 gpu-node-01 sudo[10827]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/fail2ban-client status '#011nginx-bad-request nginx-botsearch nginx-http-auth sshd'
+Aug 17 22:05:49 gpu-node-01 sudo[10827]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:05:49 gpu-node-01 sudo[10827]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:05:49 gpu-node-01 sudo[10829]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/cat /etc/fail2ban/jail.local
+Aug 17 22:05:49 gpu-node-01 sudo[10829]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:05:49 gpu-node-01 sudo[10829]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:05:57 gpu-node-01 sudo[10864]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/fail2ban-client status nginx-bad-request
+Aug 17 22:05:57 gpu-node-01 sudo[10864]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:05:57 gpu-node-01 sudo[10864]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:05:57 gpu-node-01 sudo[10866]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/fail2ban-client status nginx-botsearch
+Aug 17 22:05:57 gpu-node-01 sudo[10866]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:05:58 gpu-node-01 sudo[10866]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:05:58 gpu-node-01 sudo[10868]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/fail2ban-client status nginx-http-auth
+Aug 17 22:05:58 gpu-node-01 sudo[10868]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:05:58 gpu-node-01 sudo[10868]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:05:58 gpu-node-01 sudo[10870]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/fail2ban-client status sshd
+Aug 17 22:05:58 gpu-node-01 sudo[10870]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:05:58 gpu-node-01 sudo[10870]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:06:03 gpu-node-01 sudo[10876]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/nginx -t
+Aug 17 22:06:03 gpu-node-01 sudo[10876]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:06:03 gpu-node-01 sudo[10876]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:06:13 gpu-node-01 sudo[10891]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/ufw status verbose
+Aug 17 22:06:13 gpu-node-01 sudo[10891]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:06:13 gpu-node-01 sudo[10891]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:06:13 gpu-node-01 sudo[10903]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/iptables -L -n -v
+Aug 17 22:06:13 gpu-node-01 sudo[10903]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:06:13 gpu-node-01 sudo[10903]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:06:13 gpu-node-01 sudo[10905]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/nft list ruleset
+Aug 17 22:06:13 gpu-node-01 sudo[10905]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:06:13 gpu-node-01 sudo[10905]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:06:13 gpu-node-01 sudo[10907]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+Aug 17 22:06:13 gpu-node-01 sudo[10907]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:06:13 gpu-node-01 sudo[10907]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:07:00 gpu-node-01 sudo[11068]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/find /etc/cloudflared /root/.cloudflared -type f
+Aug 17 22:07:00 gpu-node-01 sudo[11068]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:07:00 gpu-node-01 sudo[11068]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:07:05 gpu-node-01 sudo[11075]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/cat /etc/cloudflared/config.yml
+Aug 17 22:07:05 gpu-node-01 sudo[11075]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:07:05 gpu-node-01 sudo[11075]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:11:15 gpu-node-01 sudo[11361]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/iptables -I DOCKER-USER 1 -d 172.18.0.2 -p tcp --dport 8080 -j DROP
+Aug 17 22:11:15 gpu-node-01 sudo[11361]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:11:15 gpu-node-01 sudo[11361]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:11:15 gpu-node-01 sudo[11363]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/iptables -I DOCKER-USER 1 -s 192.0.2.0/24 -d 172.18.0.2 -p tcp --dport 8080 -j ACCEPT
+Aug 17 22:11:15 gpu-node-01 sudo[11363]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:11:15 gpu-node-01 sudo[11363]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:11:15 gpu-node-01 sudo[11365]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/iptables -I DOCKER-USER 1 -s 172.18.0.0/16 -d 172.18.0.2 -p tcp --dport 8080 -j ACCEPT
+Aug 17 22:11:15 gpu-node-01 sudo[11365]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:11:15 gpu-node-01 sudo[11365]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:11:15 gpu-node-01 sudo[11367]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/iptables -L DOCKER-USER -n -v --line-numbers
+Aug 17 22:11:15 gpu-node-01 sudo[11367]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:11:15 gpu-node-01 sudo[11367]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:11:32 gpu-node-01 sudo[11670]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+Aug 17 22:11:32 gpu-node-01 sudo[11670]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:11:32 gpu-node-01 sudo[11670]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:11:38 gpu-node-01 sudo[11710]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/iptables -L DOCKER-USER -n -v --line-numbers
+Aug 17 22:11:38 gpu-node-01 sudo[11710]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:11:38 gpu-node-01 sudo[11710]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:12:22 gpu-node-01 sudo[11929]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/iptables -L DOCKER -n -v
+Aug 17 22:12:22 gpu-node-01 sudo[11929]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:12:22 gpu-node-01 sudo[11929]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:12:22 gpu-node-01 sudo[11931]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/ufw status
+Aug 17 22:12:22 gpu-node-01 sudo[11931]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:12:22 gpu-node-01 sudo[11931]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:14:26 gpu-node-01 sudo[12038]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/sed -i 's/^\\t# server_tokens off;/\\tserver_tokens off;/' /etc/nginx/nginx.conf
+Aug 17 22:14:26 gpu-node-01 sudo[12038]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:14:26 gpu-node-01 sudo[12038]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:14:30 gpu-node-01 sudo[12044]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/sed -i -e 's/^#     limit_req zone=openwebui_limit burst=100 nodelay;/    limit_req zone=openwebui_limit burst=100 nodelay;/' -e 's/^#     limit_req_status 429;/    limit_req_status 429;/' /etc/nginx/sites-enabled/openwebui-vhost
+Aug 17 22:14:30 gpu-node-01 sudo[12044]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:14:30 gpu-node-01 sudo[12044]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:14:30 gpu-node-01 sudo[12046]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/cat /etc/nginx/sites-enabled/openwebui-vhost
+Aug 17 22:14:30 gpu-node-01 sudo[12046]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:14:30 gpu-node-01 sudo[12046]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:14:36 gpu-node-01 sudo[12050]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/python3 - /etc/nginx/sites-enabled/openwebui-vhost
+Aug 17 22:14:36 gpu-node-01 sudo[12050]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:14:36 gpu-node-01 sudo[12050]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:14:36 gpu-node-01 sudo[12052]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/cat /etc/nginx/sites-enabled/openwebui-vhost
+Aug 17 22:14:36 gpu-node-01 sudo[12052]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:14:36 gpu-node-01 sudo[12052]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:14:38 gpu-node-01 sudo[12057]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/nginx -t
+Aug 17 22:14:38 gpu-node-01 sudo[12057]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:14:38 gpu-node-01 sudo[12057]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:14:38 gpu-node-01 sudo[12059]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Aug 17 22:14:38 gpu-node-01 sudo[12059]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:14:38 gpu-node-01 sudo[12059]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:20:53 gpu-node-01 sudo[12748]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/sshd -T
+Aug 17 22:20:53 gpu-node-01 sudo[12748]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:20:53 gpu-node-01 sudo[12748]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:21:03 gpu-node-01 sudo[12780]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/sed -i 's/^# X11Forwarding no$/X11Forwarding no/' /etc/ssh/sshd_config.d/hardening.conf
+Aug 17 22:21:03 gpu-node-01 sudo[12780]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:21:03 gpu-node-01 sudo[12780]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:21:03 gpu-node-01 sudo[12784]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/sshd -t
+Aug 17 22:21:03 gpu-node-01 sudo[12784]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:21:03 gpu-node-01 sudo[12784]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:21:03 gpu-node-01 sudo[12786]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/sshd -T
+Aug 17 22:21:03 gpu-node-01 sudo[12786]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:21:03 gpu-node-01 sudo[12786]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:21:06 gpu-node-01 sudo[12792]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/systemctl reload ssh
+Aug 17 22:21:06 gpu-node-01 sudo[12792]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:21:06 gpu-node-01 sudo[12792]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:23:25 gpu-node-01 sudo[12885]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/journalctl -u cloudflared --no-pager
+Aug 17 22:23:25 gpu-node-01 sudo[12885]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:23:25 gpu-node-01 sudo[12885]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:25:27 gpu-node-01 sudo[13711]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/apt install -y graphviz
+Aug 17 22:25:27 gpu-node-01 sudo[13711]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:25:35 gpu-node-01 sudo[13711]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:38:17 gpu-node-01 sudo[14836]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/bin/sed -i /^Environment=OLLAMA_SCHED_SPREAD=1$/d /etc/systemd/system/ollama.service.d/override.conf
+Aug 17 22:38:17 gpu-node-01 sudo[14836]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:38:17 gpu-node-01 sudo[14836]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:38:21 gpu-node-01 sudo[14869]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/bin/systemctl daemon-reload
+Aug 17 22:38:21 gpu-node-01 sudo[14869]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:38:22 gpu-node-01 sudo[14869]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:38:22 gpu-node-01 sudo[14930]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/bin/systemctl restart ollama
+Aug 17 22:38:22 gpu-node-01 sudo[14930]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:38:23 gpu-node-01 sudo[14930]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:38:45 gpu-node-01 sudo[15117]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/bin/apt update
+Aug 17 22:38:45 gpu-node-01 sudo[15117]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:38:47 gpu-node-01 sudo[15117]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:38:52 gpu-node-01 sudo[15517]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; ENV=DEBIAN_FRONTEND=noninteractive ; COMMAND=/usr/bin/apt install -y nvidia-driver-550
+Aug 17 22:38:52 gpu-node-01 sudo[15517]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:41:51 gpu-node-01 sudo[15517]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:42:04 gpu-node-01 sudo[50144]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/bin/tail -40 /var/lib/dkms/nvidia/550.163.01/build/make.log
+Aug 17 22:42:04 gpu-node-01 sudo[50144]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:42:04 gpu-node-01 sudo[50144]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:42:56 gpu-node-01 sudo[50356]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/sbin/dkms status
+Aug 17 22:42:56 gpu-node-01 sudo[50356]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:42:57 gpu-node-01 sudo[50356]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:42:57 gpu-node-01 sudo[50544]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/sbin/dkms remove -m nvidia -v 550.163.01 -k 6.17.0-14-generic
+Aug 17 22:42:57 gpu-node-01 sudo[50544]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:42:57 gpu-node-01 sudo[50544]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:42:57 gpu-node-01 sudo[50670]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/sbin/dkms install -m nvidia -v 550.163.01 -k 6.17.0-14-generic
+Aug 17 22:42:57 gpu-node-01 sudo[50670]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:43:32 gpu-node-01 sudo[50670]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:43:43 gpu-node-01 sudo[65095]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/bin/rm -f /var/crash/nvidia-dkms-550.0.crash
+Aug 17 22:43:43 gpu-node-01 sudo[65095]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:43:43 gpu-node-01 sudo[65095]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:43:43 gpu-node-01 sudo[65097]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; ENV=DEBIAN_FRONTEND=noninteractive ; COMMAND=/usr/bin/apt install -y nvidia-driver-570
+Aug 17 22:43:43 gpu-node-01 sudo[65097]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:47:17 gpu-node-01 sudo[65097]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:47:25 gpu-node-01 sudo[107018]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/bin/fuser -v /dev/nvidia0 /dev/nvidia1 /dev/nvidia-caps /dev/nvidiactl /dev/nvidia-modeset /dev/nvidia-uvm /dev/nvidia-uvm-tools
+Aug 17 22:47:25 gpu-node-01 sudo[107018]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:47:26 gpu-node-01 sudo[107018]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:47:30 gpu-node-01 sudo[107040]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/bin/systemctl stop ollama
+Aug 17 22:47:30 gpu-node-01 sudo[107040]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:47:30 gpu-node-01 sudo[107040]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:47:32 gpu-node-01 sudo[107045]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/bin/fuser -v /dev/nvidia0 /dev/nvidia1 /dev/nvidia-caps /dev/nvidiactl /dev/nvidia-modeset /dev/nvidia-uvm /dev/nvidia-uvm-tools
+Aug 17 22:47:32 gpu-node-01 sudo[107045]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:47:32 gpu-node-01 sudo[107045]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:47:32 gpu-node-01 sudo[107047]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/sbin/rmmod nvidia_uvm
+Aug 17 22:47:32 gpu-node-01 sudo[107047]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:47:32 gpu-node-01 sudo[107047]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:47:32 gpu-node-01 sudo[107049]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/sbin/rmmod nvidia_drm
+Aug 17 22:47:32 gpu-node-01 sudo[107049]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:47:33 gpu-node-01 sudo[107049]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:47:33 gpu-node-01 sudo[107057]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/sbin/rmmod nvidia_modeset
+Aug 17 22:47:33 gpu-node-01 sudo[107057]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:47:33 gpu-node-01 sudo[107057]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:47:33 gpu-node-01 sudo[107059]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/sbin/rmmod nvidia
+Aug 17 22:47:33 gpu-node-01 sudo[107059]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:47:33 gpu-node-01 sudo[107059]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:47:36 gpu-node-01 sudo[107069]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/sbin/modprobe nvidia
+Aug 17 22:47:36 gpu-node-01 sudo[107069]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:47:37 gpu-node-01 sudo[107069]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:47:42 gpu-node-01 sudo[107131]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/bin/systemctl start ollama
+Aug 17 22:47:42 gpu-node-01 sudo[107131]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:47:42 gpu-node-01 sudo[107131]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:48:25 gpu-node-01 sudo[107491]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/bin/apt --fix-broken install -y
+Aug 17 22:48:25 gpu-node-01 sudo[107491]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:48:26 gpu-node-01 sudo[107491]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:48:26 gpu-node-01 sudo[107497]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; ENV=DEBIAN_FRONTEND=noninteractive ; COMMAND=/usr/bin/apt autoremove -y
+Aug 17 22:48:26 gpu-node-01 sudo[107497]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:48:27 gpu-node-01 sudo[107497]: pam_unix(sudo:session): session closed for user root
+Aug 17 22:48:39 gpu-node-01 sudo[107572]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/bin/systemctl restart nvidia-persistenced
+Aug 17 22:48:39 gpu-node-01 sudo[107572]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 22:48:40 gpu-node-01 sudo[107572]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:03:57 gpu-node-01 sudo[113890]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/bin/sed -i s/^Environment=OLLAMA_NUM_PARALLEL=1$/Environment=OLLAMA_NUM_PARALLEL=4/ /etc/systemd/system/ollama.service.d/override.conf
+Aug 17 23:03:57 gpu-node-01 sudo[113890]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:03:57 gpu-node-01 sudo[113890]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:04:00 gpu-node-01 sudo[113902]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/bin/systemctl daemon-reload
+Aug 17 23:04:00 gpu-node-01 sudo[113902]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:04:01 gpu-node-01 sudo[113902]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:04:01 gpu-node-01 sudo[113965]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/bin/systemctl restart ollama
+Aug 17 23:04:01 gpu-node-01 sudo[113965]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:04:01 gpu-node-01 sudo[113965]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:18:06 gpu-node-01 sudo[119016]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/sbin/ufw status
+Aug 17 23:18:06 gpu-node-01 sudo[119016]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:18:06 gpu-node-01 sudo[119016]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:18:20 gpu-node-01 sudo[119077]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+Aug 17 23:18:20 gpu-node-01 sudo[119077]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:18:20 gpu-node-01 sudo[119077]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:19:19 gpu-node-01 sudo[119335]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/sbin/ufw status numbered
+Aug 17 23:19:19 gpu-node-01 sudo[119335]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:19:19 gpu-node-01 sudo[119335]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:19:33 gpu-node-01 sudo[119524]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/sbin/ufw --force delete 2
+Aug 17 23:19:33 gpu-node-01 sudo[119524]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:19:33 gpu-node-01 sudo[119524]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:19:33 gpu-node-01 sudo[119561]:    user : PWD=/home/user/Documents/claude_creations/session_1787022334 ; USER=root ; COMMAND=/usr/sbin/ufw status
+Aug 17 23:19:33 gpu-node-01 sudo[119561]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:19:33 gpu-node-01 sudo[119561]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:27:32 gpu-node-01 sudo[122222]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/ldconfig
+Aug 17 23:27:32 gpu-node-01 sudo[122222]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:27:32 gpu-node-01 sudo[122222]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:27:32 gpu-node-01 sudo[122224]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/ldconfig -p
+Aug 17 23:27:32 gpu-node-01 sudo[122224]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:27:32 gpu-node-01 sudo[122224]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:27:50 gpu-node-01 sudo[122304]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/grep -rl icd.d/nvidia_layers.json /etc /var/run
+Aug 17 23:27:50 gpu-node-01 sudo[122304]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:27:51 gpu-node-01 sudo[122304]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:27:58 gpu-node-01 sudo[122348]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/nvidia-ctk cdi generate --output=/var/run/cdi/nvidia.yaml
+Aug 17 23:27:58 gpu-node-01 sudo[122348]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:27:58 gpu-node-01 sudo[122348]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:30:41 gpu-node-01 sudo[123621]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/ufw status verbose
+Aug 17 23:30:41 gpu-node-01 sudo[123621]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:30:41 gpu-node-01 sudo[123621]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:30:41 gpu-node-01 sudo[123633]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/fail2ban-client status sshd
+Aug 17 23:30:41 gpu-node-01 sudo[123633]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:30:41 gpu-node-01 sudo[123633]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:31:11 gpu-node-01 sudo[123755]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/stat /etc/ufw/user.rules --format=%y
+Aug 17 23:31:11 gpu-node-01 sudo[123755]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:31:11 gpu-node-01 sudo[123755]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:31:11 gpu-node-01 sudo[123757]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/sqlite3 /var/lib/fail2ban/fail2ban.sqlite3 'SELECT datetime(timeofban, \'unixepoch\') as banned_at, ip FROM bips WHERE jail=\'sshd\' ORDER BY timeofban DESC LIMIT 10;'
+Aug 17 23:31:11 gpu-node-01 sudo[123757]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:31:11 gpu-node-01 sudo[123757]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:31:11 gpu-node-01 sudo[123759]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/sqlite3 /var/lib/fail2ban/fail2ban.sqlite3 'SELECT min(datetime(timeofban,\'unixepoch\')), max(datetime(timeofban,\'unixepoch\')) FROM bips WHERE jail=\'sshd\';'
+Aug 17 23:31:11 gpu-node-01 sudo[123759]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:31:11 gpu-node-01 sudo[123759]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:31:28 gpu-node-01 sudo[123896]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+Aug 17 23:31:28 gpu-node-01 sudo[123896]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:31:28 gpu-node-01 sudo[123896]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:33:50 gpu-node-01 sudo[125014]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/cp /tmp/claude-1000/-home-user-Documents-claude-creations/06129b26-795a-4c4c-84ed-6c3cfb5a984b/scratchpad/20-services /etc/update-motd.d/20-services
+Aug 17 23:33:50 gpu-node-01 sudo[125014]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:33:50 gpu-node-01 sudo[125014]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:33:50 gpu-node-01 sudo[125016]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/chmod 755 /etc/update-motd.d/20-services
+Aug 17 23:33:50 gpu-node-01 sudo[125016]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:33:50 gpu-node-01 sudo[125016]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:33:50 gpu-node-01 sudo[125018]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/chown root:root /etc/update-motd.d/20-services
+Aug 17 23:33:50 gpu-node-01 sudo[125018]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:33:50 gpu-node-01 sudo[125018]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:33:50 gpu-node-01 sudo[125020]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/run-parts /etc/update-motd.d/
+Aug 17 23:33:50 gpu-node-01 sudo[125020]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:33:50 gpu-node-01 sudo[125020]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:35:26 gpu-node-01 sudo[125435]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/ufw status numbered
+Aug 17 23:35:26 gpu-node-01 sudo[125435]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:35:26 gpu-node-01 sudo[125435]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:35:29 gpu-node-01 sudo[125455]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/ufw --force delete 10
+Aug 17 23:35:29 gpu-node-01 sudo[125455]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:35:29 gpu-node-01 sudo[125455]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:35:29 gpu-node-01 sudo[125491]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/ufw status
+Aug 17 23:35:29 gpu-node-01 sudo[125491]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:35:29 gpu-node-01 sudo[125491]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:36:07 gpu-node-01 sudo[125574]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/cp /tmp/claude-1000/-home-user-Documents-claude-creations/06129b26-795a-4c4c-84ed-6c3cfb5a984b/scratchpad/20-services /etc/update-motd.d/20-services
+Aug 17 23:36:07 gpu-node-01 sudo[125574]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:36:07 gpu-node-01 sudo[125574]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:36:07 gpu-node-01 sudo[125576]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/chmod 755 /etc/update-motd.d/20-services
+Aug 17 23:36:07 gpu-node-01 sudo[125576]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:36:07 gpu-node-01 sudo[125576]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:36:15 gpu-node-01 sudo[125584]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/cp /tmp/claude-1000/-home-user-Documents-claude-creations/06129b26-795a-4c4c-84ed-6c3cfb5a984b/scratchpad/20-services /etc/update-motd.d/20-services
+Aug 17 23:36:15 gpu-node-01 sudo[125584]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:36:15 gpu-node-01 sudo[125584]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:36:15 gpu-node-01 sudo[125586]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/chmod 755 /etc/update-motd.d/20-services
+Aug 17 23:36:15 gpu-node-01 sudo[125586]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:36:15 gpu-node-01 sudo[125586]: pam_unix(sudo:session): session closed for user root
+Aug 17 23:40:03 gpu-node-01 sudo[125803]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/sbin/reboot
+Aug 17 23:40:03 gpu-node-01 sudo[125803]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 17 23:40:03 gpu-node-01 sudo[125803]: pam_unix(sudo:session): session closed for user root
+Aug 18 00:02:46 gpu-node-01 lynis[7828]: - Sudoers file(s) [ FOUND ]
+Aug 18 00:02:46 gpu-node-01 lynis[7828]: - Permissions for directory: /etc/sudoers.d [ WARNING ]
+Aug 18 00:02:46 gpu-node-01 lynis[7828]: - Permissions for: /etc/sudoers [ OK ]
+Aug 18 00:02:46 gpu-node-01 lynis[7828]: - Permissions for: /etc/sudoers.d/user [ OK ]
+Aug 18 00:02:46 gpu-node-01 lynis[7828]: - Permissions for: /etc/sudoers.d/README [ OK ]
+Aug 18 00:23:03 gpu-node-01 sudo[64666]:    user : TTY=pts/1 ; PWD=/home/user ; USER=root ; COMMAND=/usr/sbin/shutdown
+Aug 18 00:23:03 gpu-node-01 sudo[64666]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 18 00:23:03 gpu-node-01 sudo[64666]: pam_unix(sudo:session): session closed for user root
+Aug 18 12:29:29 gpu-node-01 sudo[35015]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/apt update
+Aug 18 12:29:29 gpu-node-01 sudo[35015]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 18 12:29:32 gpu-node-01 sudo[35015]: pam_unix(sudo:session): session closed for user root
+Aug 18 12:29:34 gpu-node-01 sudo[35432]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/sbin/shutdown
+Aug 18 12:29:34 gpu-node-01 sudo[35432]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 18 12:29:34 gpu-node-01 sudo[35432]: pam_unix(sudo:session): session closed for user root
+Aug 18 23:17:31 gpu-node-01 sudo[5150]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/bin/apt-get update -qq
+Aug 18 23:17:31 gpu-node-01 sudo[5150]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 18 23:17:34 gpu-node-01 sudo[5150]: pam_unix(sudo:session): session closed for user root
+Aug 18 23:17:34 gpu-node-01 sudo[5586]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/bin/apt-get install -y graphviz graphviz-dev python3-pip python3-venv tesseract-ocr tesseract-ocr-eng docker-compose-plugin
+Aug 18 23:17:34 gpu-node-01 sudo[5586]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 18 23:17:40 gpu-node-01 sudo[5586]: pam_unix(sudo:session): session closed for user root
+Aug 18 23:19:24 gpu-node-01 sudo[6806]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/bin/mv /tmp/paper-processor-neo4j.service /etc/systemd/system/paper-processor-neo4j.service
+Aug 18 23:19:24 gpu-node-01 sudo[6806]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 18 23:19:24 gpu-node-01 sudo[6806]: pam_unix(sudo:session): session closed for user root
+Aug 18 23:19:24 gpu-node-01 sudo[6808]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/bin/mv /tmp/cosmos-dashboard.service /etc/systemd/system/cosmos-dashboard.service
+Aug 18 23:19:24 gpu-node-01 sudo[6808]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 18 23:19:24 gpu-node-01 sudo[6808]: pam_unix(sudo:session): session closed for user root
+Aug 18 23:19:24 gpu-node-01 sudo[6810]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/bin/mv /tmp/96-cosmosgl-status /etc/update-motd.d/96-cosmosgl-status
+Aug 18 23:19:24 gpu-node-01 sudo[6810]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 18 23:19:24 gpu-node-01 sudo[6810]: pam_unix(sudo:session): session closed for user root
+Aug 18 23:19:24 gpu-node-01 sudo[6812]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/bin/chmod 644 /etc/systemd/system/paper-processor-neo4j.service /etc/systemd/system/cosmos-dashboard.service
+Aug 18 23:19:24 gpu-node-01 sudo[6812]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 18 23:19:24 gpu-node-01 sudo[6812]: pam_unix(sudo:session): session closed for user root
+Aug 18 23:19:24 gpu-node-01 sudo[6814]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/bin/chmod 755 /etc/update-motd.d/96-cosmosgl-status
+Aug 18 23:19:24 gpu-node-01 sudo[6814]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 18 23:19:24 gpu-node-01 sudo[6814]: pam_unix(sudo:session): session closed for user root
+Aug 18 23:19:24 gpu-node-01 sudo[6816]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/bin/systemctl daemon-reload
+Aug 18 23:19:24 gpu-node-01 sudo[6816]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 18 23:19:26 gpu-node-01 sudo[6816]: pam_unix(sudo:session): session closed for user root
+Aug 18 23:19:26 gpu-node-01 sudo[6870]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/bin/systemctl enable --now paper-processor-neo4j.service
+Aug 18 23:19:26 gpu-node-01 sudo[6870]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 18 23:19:27 gpu-node-01 sudo[6870]: pam_unix(sudo:session): session closed for user root
+Aug 18 23:19:47 gpu-node-01 sudo[7447]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/bin/systemctl enable --now cosmos-dashboard.service
+Aug 18 23:19:47 gpu-node-01 sudo[7447]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 18 23:19:49 gpu-node-01 sudo[7447]: pam_unix(sudo:session): session closed for user root
+Aug 18 23:19:57 gpu-node-01 sudo[7516]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/sbin/ufw status verbose
+Aug 18 23:19:57 gpu-node-01 sudo[7516]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 18 23:19:57 gpu-node-01 sudo[7516]: pam_unix(sudo:session): session closed for user root
+Aug 18 23:22:11 gpu-node-01 sudo[7625]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/sbin/ufw allow from 192.0.2.0/24 to any port 8686 proto tcp comment 'CosmosGL dashboard (Lobster Graph) from LAN'
+Aug 18 23:22:11 gpu-node-01 sudo[7625]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 18 23:22:11 gpu-node-01 sudo[7625]: pam_unix(sudo:session): session closed for user root
+Aug 18 23:22:11 gpu-node-01 sudo[7648]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/sbin/ufw status
+Aug 18 23:22:11 gpu-node-01 sudo[7648]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 18 23:22:11 gpu-node-01 sudo[7648]: pam_unix(sudo:session): session closed for user root
+Aug 19 00:02:49 gpu-node-01 sudo[17110]:    user : PWD=/home/user/programs/paper_proc ; USER=root ; COMMAND=/usr/bin/systemctl restart ollama
+Aug 19 00:02:49 gpu-node-01 sudo[17110]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 19 00:02:49 gpu-node-01 sudo[17110]: pam_unix(sudo:session): session closed for user root
+Aug 19 00:14:40 gpu-node-01 lynis[19435]: - Sudoers file(s) [ FOUND ]
+Aug 19 00:14:40 gpu-node-01 lynis[19435]: - Permissions for directory: /etc/sudoers.d [ WARNING ]
+Aug 19 00:14:40 gpu-node-01 lynis[19435]: - Permissions for: /etc/sudoers [ OK ]
+Aug 19 00:14:40 gpu-node-01 lynis[19435]: - Permissions for: /etc/sudoers.d/user [ OK ]
+Aug 19 00:14:40 gpu-node-01 lynis[19435]: - Permissions for: /etc/sudoers.d/README [ OK ]
+Aug 19 01:37:45 gpu-node-01 sudo[84197]:    user : PWD=/home/user/programs/paper_proc ; USER=root ; COMMAND=/usr/bin/true
+Aug 19 01:37:45 gpu-node-01 sudo[84197]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 19 01:37:45 gpu-node-01 sudo[84197]: pam_unix(sudo:session): session closed for user root
+Aug 19 01:37:56 gpu-node-01 sudo[84201]:    user : PWD=/home/user/programs/paper_proc ; USER=root ; COMMAND=/usr/bin/install -o root -g root -m 0755 /tmp/claude-1000/-home-user-programs-paper-proc/9e248071-514a-41b5-91b1-3d1c0a93faa8/scratchpad/97-todo-git-push-auth /etc/update-motd.d/97-todo-git-push-auth
+Aug 19 01:37:56 gpu-node-01 sudo[84201]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 19 01:37:56 gpu-node-01 sudo[84201]: pam_unix(sudo:session): session closed for user root
+Aug 19 01:37:56 gpu-node-01 sudo[84204]:    user : PWD=/home/user/programs/paper_proc ; USER=root ; COMMAND=/usr/bin/run-parts /etc/update-motd.d/
+Aug 19 01:37:56 gpu-node-01 sudo[84204]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 19 01:37:57 gpu-node-01 sudo[84204]: pam_unix(sudo:session): session closed for user root
+Aug 19 14:27:15 gpu-node-01 sudo[156249]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/true
+Aug 19 14:27:15 gpu-node-01 sudo[156249]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 19 14:27:15 gpu-node-01 sudo[156249]: pam_unix(sudo:session): session closed for user root
+Aug 19 14:57:18 gpu-node-01 sudo[159622]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/bin/apt-get update
+Aug 19 14:57:18 gpu-node-01 sudo[159622]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 19 14:57:24 gpu-node-01 sudo[159622]: pam_unix(sudo:session): session closed for user root
+Aug 19 14:57:24 gpu-node-01 sudo[159621]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/bin/apt-get install -y gh
+Aug 19 14:57:24 gpu-node-01 sudo[159621]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 19 14:57:34 gpu-node-01 sudo[159621]: pam_unix(sudo:session): session closed for user root
+Aug 20 00:10:16 gpu-node-01 lynis[202578]: - Sudoers file(s) [ FOUND ]
+Aug 20 00:10:16 gpu-node-01 lynis[202578]: - Permissions for directory: /etc/sudoers.d [ WARNING ]
+Aug 20 00:10:16 gpu-node-01 lynis[202578]: - Permissions for: /etc/sudoers [ OK ]
+Aug 20 00:10:16 gpu-node-01 lynis[202578]: - Permissions for: /etc/sudoers.d/user [ OK ]
+Aug 20 00:10:16 gpu-node-01 lynis[202578]: - Permissions for: /etc/sudoers.d/README [ OK ]
+Aug 20 23:18:19 gpu-node-01 sudo[364879]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/apt update
+Aug 20 23:18:19 gpu-node-01 sudo[364879]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 20 23:18:30 gpu-node-01 sudo[364879]: pam_unix(sudo:session): session closed for user root
+Aug 20 23:18:32 gpu-node-01 sudo[365336]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/apt upgrade
+Aug 20 23:18:32 gpu-node-01 sudo[365336]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 20 23:18:37 gpu-node-01 sudo[365336]: pam_unix(sudo:session): session closed for user root
+Aug 21 00:15:17 gpu-node-01 lynis[370777]: - Sudoers file(s) [ FOUND ]
+Aug 21 00:15:17 gpu-node-01 lynis[370777]: - Permissions for directory: /etc/sudoers.d [ WARNING ]
+Aug 21 00:15:17 gpu-node-01 lynis[370777]: - Permissions for: /etc/sudoers [ OK ]
+Aug 21 00:15:17 gpu-node-01 lynis[370777]: - Permissions for: /etc/sudoers.d/user [ OK ]
+Aug 21 00:15:17 gpu-node-01 lynis[370777]: - Permissions for: /etc/sudoers.d/README [ OK ]
+Aug 22 00:28:39 gpu-node-01 lynis[527668]: - Sudoers file(s) [ FOUND ]
+Aug 22 00:28:39 gpu-node-01 lynis[527668]: - Permissions for directory: /etc/sudoers.d [ WARNING ]
+Aug 22 00:28:39 gpu-node-01 lynis[527668]: - Permissions for: /etc/sudoers [ OK ]
+Aug 22 00:28:39 gpu-node-01 lynis[527668]: - Permissions for: /etc/sudoers.d/user [ OK ]
+Aug 22 00:28:39 gpu-node-01 lynis[527668]: - Permissions for: /etc/sudoers.d/README [ OK ]
+Aug 22 18:00:47 gpu-node-01 sudo[654650]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/apt update
+Aug 22 18:00:47 gpu-node-01 sudo[654650]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 18:00:50 gpu-node-01 sudo[654650]: pam_unix(sudo:session): session closed for user root
+Aug 22 18:00:53 gpu-node-01 sudo[655056]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/apt upgrade
+Aug 22 18:00:53 gpu-node-01 sudo[655056]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 18:00:54 gpu-node-01 sudo[655056]: pam_unix(sudo:session): session closed for user root
+Aug 22 18:00:59 gpu-node-01 sudo[655083]:    user : TTY=pts/0 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/apt autoremove
+Aug 22 18:00:59 gpu-node-01 sudo[655083]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 18:01:00 gpu-node-01 sudo[655083]: pam_unix(sudo:session): session closed for user root
+Aug 22 21:06:41 gpu-node-01 sudo[669009]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/true
+Aug 22 21:06:41 gpu-node-01 sudo[669009]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 21:06:41 gpu-node-01 sudo[669009]: pam_unix(sudo:session): session closed for user root
+Aug 22 21:07:16 gpu-node-01 sudo[669059]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/lsof -i -p 160375
+Aug 22 21:07:16 gpu-node-01 sudo[669059]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 21:07:17 gpu-node-01 sudo[669059]: pam_unix(sudo:session): session closed for user root
+Aug 22 21:07:17 gpu-node-01 sudo[669063]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/lsof -i -p 668605
+Aug 22 21:07:17 gpu-node-01 sudo[669063]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 21:07:17 gpu-node-01 sudo[669063]: pam_unix(sudo:session): session closed for user root
+Aug 22 21:08:36 gpu-node-01 sudo[669609]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/crontab -l -u root
+Aug 22 21:08:36 gpu-node-01 sudo[669609]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 21:08:36 gpu-node-01 sudo[669609]: pam_unix(sudo:session): session closed for user root
+Aug 22 21:08:36 gpu-node-01 sudo[669632]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/cat /proc/2516/environ
+Aug 22 21:08:36 gpu-node-01 sudo[669632]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 21:08:36 gpu-node-01 sudo[669632]: pam_unix(sudo:session): session closed for user root
+Aug 22 21:12:36 gpu-node-01 sudo[671641]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/cat /proc/156820/environ
+Aug 22 21:12:36 gpu-node-01 sudo[671641]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 21:12:36 gpu-node-01 sudo[671641]: pam_unix(sudo:session): session closed for user root
+Aug 22 21:38:15 gpu-node-01 sudo[676699]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/cat /proc/156820/environ
+Aug 22 21:38:15 gpu-node-01 sudo[676699]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 21:38:15 gpu-node-01 sudo[676699]: pam_unix(sudo:session): session closed for user root
+Aug 22 21:38:15 gpu-node-01 sudo[676702]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/readlink /proc/156820/cwd
+Aug 22 21:38:15 gpu-node-01 sudo[676702]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 21:38:15 gpu-node-01 sudo[676702]: pam_unix(sudo:session): session closed for user root
+Aug 22 21:38:27 gpu-node-01 sudo[676724]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/cat /proc/160375/environ
+Aug 22 21:38:27 gpu-node-01 sudo[676724]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 21:38:27 gpu-node-01 sudo[676724]: pam_unix(sudo:session): session closed for user root
+Aug 22 21:41:14 gpu-node-01 sudo[677410]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/ls -la /proc/156820/fd
+Aug 22 21:41:14 gpu-node-01 sudo[677410]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 21:41:14 gpu-node-01 sudo[677410]: pam_unix(sudo:session): session closed for user root
+Aug 22 21:42:32 gpu-node-01 sudo[677550]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/cat /proc/17132/environ
+Aug 22 21:42:32 gpu-node-01 sudo[677550]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 21:42:32 gpu-node-01 sudo[677550]: pam_unix(sudo:session): session closed for user root
+Aug 22 21:51:29 gpu-node-01 sudo[678386]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/cp /tmp/claude-1000/-home-user-Documents-claude-creations/961271ad-72b0-48e0-99ea-b9e68aae79ad/scratchpad/94-paperproc-gpu-workers /etc/update-motd.d/94-paperproc-gpu-workers
+Aug 22 21:51:29 gpu-node-01 sudo[678386]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 21:51:29 gpu-node-01 sudo[678386]: pam_unix(sudo:session): session closed for user root
+Aug 22 21:51:29 gpu-node-01 sudo[678388]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/chmod 755 /etc/update-motd.d/94-paperproc-gpu-workers
+Aug 22 21:51:29 gpu-node-01 sudo[678388]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 21:51:29 gpu-node-01 sudo[678388]: pam_unix(sudo:session): session closed for user root
+Aug 22 21:51:29 gpu-node-01 sudo[678390]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/chown root:root /etc/update-motd.d/94-paperproc-gpu-workers
+Aug 22 21:51:29 gpu-node-01 sudo[678390]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 21:51:29 gpu-node-01 sudo[678390]: pam_unix(sudo:session): session closed for user root
+Aug 22 22:02:48 gpu-node-01 sudo[680432]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/systemctl stop cosmos-dashboard
+Aug 22 22:02:48 gpu-node-01 sudo[680432]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 22:02:48 gpu-node-01 sudo[680432]: pam_unix(sudo:session): session closed for user root
+Aug 22 22:02:49 gpu-node-01 sudo[680440]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/systemctl stop paper-processor-neo4j
+Aug 22 22:02:49 gpu-node-01 sudo[680440]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 22:03:00 gpu-node-01 sudo[680440]: pam_unix(sudo:session): session closed for user root
+Aug 22 22:04:39 gpu-node-01 sudo[680783]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/shutdown -h now
+Aug 22 22:04:39 gpu-node-01 sudo[680783]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 22 22:04:39 gpu-node-01 sudo[680783]: pam_unix(sudo:session): session closed for user root
+Aug 23 12:18:05 gpu-node-01 sudo[5316]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/bin/apt-get update -qq
+Aug 23 12:18:05 gpu-node-01 sudo[5316]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 12:18:11 gpu-node-01 sudo[5316]: pam_unix(sudo:session): session closed for user root
+Aug 23 12:18:11 gpu-node-01 sudo[5315]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/bin/apt-get install -y mosh
+Aug 23 12:18:11 gpu-node-01 sudo[5315]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 12:18:15 gpu-node-01 sudo[5315]: pam_unix(sudo:session): session closed for user root
+Aug 23 12:26:57 gpu-node-01 sudo[8009]:    user : TTY=pts/0 ; PWD=/home/user/programs/paper_proc ; USER=root ; COMMAND=/usr/bin/ss -ltnp '( sport = :11434 )'
+Aug 23 12:26:57 gpu-node-01 sudo[8009]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 12:26:57 gpu-node-01 sudo[8009]: pam_unix(sudo:session): session closed for user root
+Aug 23 12:26:57 gpu-node-01 sudo[8015]:    user : TTY=pts/0 ; PWD=/home/user/programs/paper_proc ; USER=root ; COMMAND=/usr/bin/systemctl status ollama --no-pager
+Aug 23 12:26:57 gpu-node-01 sudo[8015]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 12:26:57 gpu-node-01 sudo[8015]: pam_unix(sudo:session): session closed for user root
+Aug 23 12:27:25 gpu-node-01 sudo[8043]:    user : TTY=pts/0 ; PWD=/home/user/programs/paper_proc ; USER=root ; COMMAND=/usr/bin/systemctl cat ollama
+Aug 23 12:27:25 gpu-node-01 sudo[8043]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 12:27:43 gpu-node-01 sudo[8043]: pam_unix(sudo:session): session closed for user root
+Aug 23 12:28:18 gpu-node-01 sudo[8085]:    user : TTY=pts/0 ; PWD=/home/user/programs/paper_proc ; USER=root ; COMMAND=/usr/bin/systemctl edit ollama
+Aug 23 12:28:18 gpu-node-01 sudo[8085]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 12:29:00 gpu-node-01 sudo[8085]: pam_unix(sudo:session): session closed for user root
+Aug 23 12:29:02 gpu-node-01 sudo[8178]:    user : TTY=pts/0 ; PWD=/home/user/programs/paper_proc ; USER=root ; COMMAND=/usr/bin/systemctl edit ollama
+Aug 23 12:29:02 gpu-node-01 sudo[8178]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 12:29:25 gpu-node-01 sudo[8178]: pam_unix(sudo:session): session closed for user root
+Aug 23 12:29:36 gpu-node-01 sudo[8253]:    user : TTY=pts/0 ; PWD=/home/user/programs/paper_proc ; USER=root ; COMMAND=/usr/bin/systemctl restart ollama
+Aug 23 12:29:36 gpu-node-01 sudo[8253]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 12:29:36 gpu-node-01 sudo[8253]: pam_unix(sudo:session): session closed for user root
+Aug 23 12:29:38 gpu-node-01 sudo[8398]:    user : TTY=pts/0 ; PWD=/home/user/programs/paper_proc ; USER=root ; COMMAND=/usr/bin/systemctl restart ollama.service
+Aug 23 12:29:38 gpu-node-01 sudo[8398]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 12:29:38 gpu-node-01 sudo[8398]: pam_unix(sudo:session): session closed for user root
+Aug 23 12:29:44 gpu-node-01 sudo[8565]:    user : TTY=pts/0 ; PWD=/home/user/programs/paper_proc ; USER=root ; COMMAND=/usr/bin/systemctl stop ollama.service
+Aug 23 12:29:44 gpu-node-01 sudo[8565]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 12:29:44 gpu-node-01 sudo[8565]: pam_unix(sudo:session): session closed for user root
+Aug 23 12:29:48 gpu-node-01 sudo[8574]:    user : TTY=pts/0 ; PWD=/home/user/programs/paper_proc ; USER=root ; COMMAND=/usr/bin/systemctl status ollama.service
+Aug 23 12:29:48 gpu-node-01 sudo[8574]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 12:29:50 gpu-node-01 sudo[8574]: pam_unix(sudo:session): session closed for user root
+Aug 23 12:29:55 gpu-node-01 sudo[8578]:    user : TTY=pts/0 ; PWD=/home/user/programs/paper_proc ; USER=root ; COMMAND=/usr/bin/systemctl start ollama.service
+Aug 23 12:29:55 gpu-node-01 sudo[8578]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 12:29:55 gpu-node-01 sudo[8578]: pam_unix(sudo:session): session closed for user root
+Aug 23 12:36:44 gpu-node-01 sudo[10331]:    user : TTY=pts/1 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/systemctl daemon-reload
+Aug 23 12:36:44 gpu-node-01 sudo[10331]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 12:36:45 gpu-node-01 sudo[10331]: pam_unix(sudo:session): session closed for user root
+Aug 23 12:36:45 gpu-node-01 sudo[10387]:    user : TTY=pts/1 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/systemctl restart ollama
+Aug 23 12:36:45 gpu-node-01 sudo[10387]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 12:36:45 gpu-node-01 sudo[10387]: pam_unix(sudo:session): session closed for user root
+Aug 23 12:36:45 gpu-node-01 sudo[10393]:    user : TTY=pts/1 ; PWD=/home/user ; USER=root ; COMMAND=/usr/bin/ss -ltnp '( sport = :11434 )'
+Aug 23 12:36:45 gpu-node-01 sudo[10393]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 12:36:45 gpu-node-01 sudo[10393]: pam_unix(sudo:session): session closed for user root
+Aug 23 13:23:45 gpu-node-01 sudo[20313]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/bin/ss -tlnp
+Aug 23 13:23:45 gpu-node-01 sudo[20313]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 13:23:45 gpu-node-01 sudo[20313]: pam_unix(sudo:session): session closed for user root
+Aug 23 13:23:56 gpu-node-01 sudo[20330]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/bin/cat /proc/3191/cmdline
+Aug 23 13:23:56 gpu-node-01 sudo[20330]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 13:23:56 gpu-node-01 sudo[20330]: pam_unix(sudo:session): session closed for user root
+Aug 23 13:23:56 gpu-node-01 sudo[20328]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/bin/readlink /proc/3191/cwd
+Aug 23 13:23:56 gpu-node-01 sudo[20328]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 13:23:56 gpu-node-01 sudo[20328]: pam_unix(sudo:session): session closed for user root
+Aug 23 13:42:57 gpu-node-01 sudo[22211]:    user : PWD=/home/user ; USER=root ; COMMAND=/usr/sbin/ufw status verbose
+Aug 23 13:42:57 gpu-node-01 sudo[22211]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 13:42:58 gpu-node-01 sudo[22211]: pam_unix(sudo:session): session closed for user root
+Aug 23 15:02:53 gpu-node-01 sudo[28492]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/true
+Aug 23 15:02:53 gpu-node-01 sudo[28492]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 15:02:53 gpu-node-01 sudo[28492]: pam_unix(sudo:session): session closed for user root
+Aug 23 15:03:42 gpu-node-01 sudo[28566]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/cp /tmp/claude-1000/-home-user-Documents-claude-creations/429857a8-b388-46fb-968c-3f95fd3dafe6/scratchpad/94-paperproc-howto /etc/update-motd.d/94-paperproc-howto
+Aug 23 15:03:42 gpu-node-01 sudo[28566]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 15:03:42 gpu-node-01 sudo[28566]: pam_unix(sudo:session): session closed for user root
+Aug 23 15:03:42 gpu-node-01 sudo[28568]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/chmod +x /etc/update-motd.d/94-paperproc-howto
+Aug 23 15:03:42 gpu-node-01 sudo[28568]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 15:03:42 gpu-node-01 sudo[28568]: pam_unix(sudo:session): session closed for user root
+Aug 23 15:03:42 gpu-node-01 sudo[28570]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/chown root:root /etc/update-motd.d/94-paperproc-howto
+Aug 23 15:03:42 gpu-node-01 sudo[28570]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 15:03:42 gpu-node-01 sudo[28570]: pam_unix(sudo:session): session closed for user root
+Aug 23 15:03:53 gpu-node-01 sudo[28718]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/chmod 755 /etc/update-motd.d/94-paperproc-howto
+Aug 23 15:03:53 gpu-node-01 sudo[28718]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 15:03:53 gpu-node-01 sudo[28718]: pam_unix(sudo:session): session closed for user root
+Aug 23 15:14:10 gpu-node-01 sudo[29630]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/cp /home/user/programs/paper_proc/docs/sessions/1787515405_operator-howto-motd/94-paperproc-howto /etc/update-motd.d/94-paperproc-howto
+Aug 23 15:14:10 gpu-node-01 sudo[29630]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 15:14:10 gpu-node-01 sudo[29630]: pam_unix(sudo:session): session closed for user root
+Aug 23 15:14:10 gpu-node-01 sudo[29632]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/chmod 755 /etc/update-motd.d/94-paperproc-howto
+Aug 23 15:14:10 gpu-node-01 sudo[29632]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 15:14:10 gpu-node-01 sudo[29632]: pam_unix(sudo:session): session closed for user root
+Aug 23 15:14:10 gpu-node-01 sudo[29634]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/chown root:root /etc/update-motd.d/94-paperproc-howto
+Aug 23 15:14:10 gpu-node-01 sudo[29634]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 23 15:14:10 gpu-node-01 sudo[29634]: pam_unix(sudo:session): session closed for user root
+Aug 24 00:16:15 gpu-node-01 lynis[99863]: - Sudoers file(s) [ FOUND ]
+Aug 24 00:16:15 gpu-node-01 lynis[99863]: - Permissions for directory: /etc/sudoers.d [ WARNING ]
+Aug 24 00:16:15 gpu-node-01 lynis[99863]: - Permissions for: /etc/sudoers [ OK ]
+Aug 24 00:16:15 gpu-node-01 lynis[99863]: - Permissions for: /etc/sudoers.d/user [ OK ]
+Aug 24 00:16:15 gpu-node-01 lynis[99863]: - Permissions for: /etc/sudoers.d/README [ OK ]
+Aug 24 11:05:31 gpu-node-01 sudo[209958]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/sbin/ufw status verbose
+Aug 24 11:05:31 gpu-node-01 sudo[209958]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 24 11:05:31 gpu-node-01 sudo[209958]: pam_unix(sudo:session): session closed for user root
+Aug 24 11:05:48 gpu-node-01 sudo[210026]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/true
+Aug 24 11:05:48 gpu-node-01 sudo[210026]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 24 11:05:48 gpu-node-01 sudo[210026]: pam_unix(sudo:session): session closed for user root
+Aug 24 11:05:48 gpu-node-01 sudo[210028]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/grep -i warning\\[ /var/log/lynis-report.dat
+Aug 24 11:05:48 gpu-node-01 sudo[210028]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 24 11:05:48 gpu-node-01 sudo[210028]: pam_unix(sudo:session): session closed for user root
+Aug 24 11:05:48 gpu-node-01 sudo[210031]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/grep -ic suggestion\\[ /var/log/lynis-report.dat
+Aug 24 11:05:48 gpu-node-01 sudo[210031]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 24 11:05:48 gpu-node-01 sudo[210031]: pam_unix(sudo:session): session closed for user root
+Aug 24 11:05:48 gpu-node-01 sudo[210033]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/grep -i hardening_index /var/log/lynis-report.dat
+Aug 24 11:05:48 gpu-node-01 sudo[210033]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 24 11:05:48 gpu-node-01 sudo[210033]: pam_unix(sudo:session): session closed for user root
+Aug 24 11:06:16 gpu-node-01 sudo[210061]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+Aug 24 11:06:16 gpu-node-01 sudo[210061]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 24 11:06:16 gpu-node-01 sudo[210061]: pam_unix(sudo:session): session closed for user root
+Aug 24 11:06:18 gpu-node-01 sudo[210088]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/grep suggestion\\[ /var/log/lynis-report.dat
+Aug 24 11:06:18 gpu-node-01 sudo[210088]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 24 11:06:18 gpu-node-01 sudo[210088]: pam_unix(sudo:session): session closed for user root
+Aug 24 11:06:18 gpu-node-01 sudo[210092]:    user : PWD=/home/user/Documents/claude_creations ; USER=root ; COMMAND=/usr/bin/grep -iE ^warning /var/log/lynis-report.dat
+Aug 24 11:06:18 gpu-node-01 sudo[210092]: pam_unix(sudo:session): session opened for user root(uid=0) by user(uid=1000)
+Aug 24 11:06:18 gpu-node-01 sudo[210092]: pam_unix(sudo:session): session closed for user root
