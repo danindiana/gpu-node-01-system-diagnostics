@@ -1,0 +1,24 @@
+digraph VerdictSlotSwap {
+  rankdir=LR;
+  bgcolor="#0b0b18";
+  fontname="Helvetica";
+  fontsize=20;
+  fontcolor="#e0f7ff";
+  labelloc="t";
+  label="Would Moving the 1060 Into the Gen3 Slot Help?";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#12122a", color="#00e5ff", fontcolor="#e0f7ff", penwidth=2];
+  edge [fontname="Helvetica", fontsize=10, color="#00e5ff", fontcolor="#8be9fd"];
+
+  question [label="Question:\nswap GTX 1060 into the\nP4000's Gen3-capable slot?", shape=box3d, fillcolor="#1a1a3a", color="#ff00c8", fontcolor="#ffd6f7"];
+
+  finding1 [label="Finding 1 (PCIe report):\n1060 uses <1% of even its\ncurrent Gen2 bandwidth\n(~70 MB/s of ~8 GB/s)", color="#39ff14", fontcolor="#c8ffb0"];
+
+  finding2 [label="Finding 2 (this benchmark):\nP4000 vs 1060 tok/s is a\nstatistical tie on identical\nwork -- paper-spec edge\ndoesn't show up in practice", color="#ff9100", fontcolor="#ffd9a8"];
+
+  verdict [label="VERDICT: NO CHANGE\nNeither PCIe bandwidth nor\nraw GPU speed is the limiting\nfactor for this workload", shape=box3d, fillcolor="#2a0a2a", color="#ff00c8", fontcolor="#ff8ce8", penwidth=3];
+
+  question -> finding1;
+  question -> finding2;
+  finding1 -> verdict;
+  finding2 -> verdict;
+}

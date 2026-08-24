@@ -1,0 +1,26 @@
+digraph BenchmarkResultsComparison {
+  bgcolor="#0b0b18";
+  fontname="Helvetica";
+  fontsize=20;
+  fontcolor="#e0f7ff";
+  labelloc="t";
+  label="Head-to-Head Benchmark — Decode Throughput, 3 Runs Each";
+
+  chart [shape=plaintext, label=<
+    <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="6" CELLPADDING="4">
+      <TR><TD ALIGN="LEFT"><FONT COLOR="#ff9100" POINT-SIZE="13"><B>Quadro P4000</B></FONT></TD><TD></TD></TR>
+      <TR><TD ALIGN="LEFT"><FONT COLOR="#e0f7ff">Run 1</FONT></TD><TD BGCOLOR="#ff9100" WIDTH="275" HEIGHT="18"><FONT COLOR="#0b0b18"> 8.27 tok/s</FONT></TD></TR>
+      <TR><TD ALIGN="LEFT"><FONT COLOR="#e0f7ff">Run 2</FONT></TD><TD BGCOLOR="#ff9100" WIDTH="268" HEIGHT="18"><FONT COLOR="#0b0b18"> 8.07 tok/s</FONT></TD></TR>
+      <TR><TD ALIGN="LEFT"><FONT COLOR="#e0f7ff">Run 3</FONT></TD><TD BGCOLOR="#ff9100" WIDTH="274" HEIGHT="18"><FONT COLOR="#0b0b18"> 8.23 tok/s</FONT></TD></TR>
+      <TR><TD ALIGN="LEFT"><FONT COLOR="#ffd9a8"><B>Average</B></FONT></TD><TD BGCOLOR="#ffb84d" WIDTH="272" HEIGHT="20"><FONT COLOR="#0b0b18"><B> 8.19 tok/s</B></FONT></TD></TR>
+      <TR><TD COLSPAN="2"> </TD></TR>
+      <TR><TD ALIGN="LEFT"><FONT COLOR="#39ff14" POINT-SIZE="13"><B>GTX 1060 6GB</B></FONT></TD><TD></TD></TR>
+      <TR><TD ALIGN="LEFT"><FONT COLOR="#e0f7ff">Run 1</FONT></TD><TD BGCOLOR="#39ff14" WIDTH="276" HEIGHT="18"><FONT COLOR="#0b0b18"> 8.31 tok/s</FONT></TD></TR>
+      <TR><TD ALIGN="LEFT"><FONT COLOR="#e0f7ff">Run 2</FONT></TD><TD BGCOLOR="#39ff14" WIDTH="270" HEIGHT="18"><FONT COLOR="#0b0b18"> 8.11 tok/s</FONT></TD></TR>
+      <TR><TD ALIGN="LEFT"><FONT COLOR="#e0f7ff">Run 3</FONT></TD><TD BGCOLOR="#39ff14" WIDTH="300" HEIGHT="18"><FONT COLOR="#0b0b18"> 9.02 tok/s</FONT></TD></TR>
+      <TR><TD ALIGN="LEFT"><FONT COLOR="#c8ffb0"><B>Average</B></FONT></TD><TD BGCOLOR="#7dff5c" WIDTH="282" HEIGHT="20"><FONT COLOR="#0b0b18"><B> 8.48 tok/s</B></FONT></TD></TR>
+      <TR><TD COLSPAN="2"> </TD></TR>
+      <TR><TD COLSPAN="2" ALIGN="LEFT"><FONT COLOR="#ff00c8" POINT-SIZE="12"><B>Verdict: statistical tie (~3.5% gap, within ~11% run-to-run noise)</B></FONT></TD></TR>
+    </TABLE>
+  >];
+}

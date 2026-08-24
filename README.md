@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="Diagrams" src="https://img.shields.io/badge/diagrams-10-informational">
+  <img alt="Diagrams" src="https://img.shields.io/badge/diagrams-14-informational">
   <img alt="Made with Graphviz" src="https://img.shields.io/badge/made%20with-graphviz-blue">
   <img alt="Shell" src="https://img.shields.io/badge/shell-bash-yellow">
   <img alt="Platform" src="https://img.shields.io/badge/platform-linux-lightgrey">
@@ -35,6 +35,7 @@
 - [What's inside](#whats-inside)
   - [PCIe / GPU I/O set](#pcie--gpu-io-set)
   - [System / security set](#system--security-set)
+  - [Benchmark set (dark/neon)](#benchmark-set-darkneon)
 - [Reports](#reports)
 - [Toolchain](#toolchain)
 - [Redaction policy](#redaction-policy)
@@ -52,7 +53,7 @@ Everything here is a **point-in-time snapshot**, not continuous monitoring — r
 
 ## What's inside
 
-10 diagrams total, each as a Graphviz `.dot` source plus rendered `.png` and `.svg`. Click through to the full-size `.svg` for a crisp/zoomable version.
+14 diagrams total, each as a Graphviz `.dot` source plus rendered `.png` and `.svg`. Click through to the full-size `.svg` for a crisp/zoomable version.
 
 ### PCIe / GPU I/O set
 
@@ -77,6 +78,17 @@ Five more, added to cover resource, storage, service, security, and interrupt di
 | [![](diagrams/service-dependency-map.png)](diagrams/service-dependency-map.svg) **[service-dependency-map](diagrams/service-dependency-map.svg)** | ~19 running services grouped by role: security, web/ingress, containers, AI serving, monitoring |
 | [![](diagrams/security-posture-overview.png)](diagrams/security-posture-overview.svg) **[security-posture-overview](diagrams/security-posture-overview.svg)** | ufw, fail2ban, SSH hardening, and the automated Lynis audit score, in one picture |
 | [![](diagrams/interrupt-landscape.png)](diagrams/interrupt-landscape.svg) **[interrupt-landscape](diagrams/interrupt-landscape.svg)** | All major interrupt sources side by side — disk and network dwarf either GPU by 7–14x |
+
+### Benchmark set (dark/neon)
+
+Four more, in their own [`benchmark-neon/`](benchmark-neon/) subfolder with a distinct dark-background, neon color scheme — visualizing a controlled head-to-head experiment that grew out of a question about the two GPUs: *"if the GTX 1060 were moved into the P4000's PCIe Gen3 slot, would it outperform it?"* Short answer: no — see the diagrams (and the `PCI_GPU_IO_REPORT.md` correction section) for why.
+
+| Diagram | What it shows |
+|---|---|
+| [![](benchmark-neon/benchmark-methodology.png)](benchmark-neon/benchmark-methodology.svg) **[benchmark-methodology](benchmark-neon/benchmark-methodology.svg)** | The controlled test setup: identical model + prompt, GPUs pinned via `CUDA_VISIBLE_DEVICES`, 3 runs each, clean teardown |
+| [![](benchmark-neon/benchmark-results-comparison.png)](benchmark-neon/benchmark-results-comparison.svg) **[benchmark-results-comparison](benchmark-neon/benchmark-results-comparison.svg)** | Real per-run decode throughput, both cards, rendered as neon bars — P4000 8.19 tok/s avg vs. GTX 1060 8.48 tok/s avg |
+| [![](benchmark-neon/spec-vs-reality.png)](benchmark-neon/spec-vs-reality.svg) **[spec-vs-reality](benchmark-neon/spec-vs-reality.svg)** | Paper specs predicted the P4000 ~27% faster (more cores, more memory bandwidth) — measured reality was a statistical tie |
+| [![](benchmark-neon/verdict-slot-swap.png)](benchmark-neon/verdict-slot-swap.svg) **[verdict-slot-swap](benchmark-neon/verdict-slot-swap.svg)** | The final verdict, combining this benchmark with the PCIe-throughput finding: swapping slots would change nothing |
 
 ## Reports
 

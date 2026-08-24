@@ -1,0 +1,32 @@
+digraph BenchmarkMethodology {
+  rankdir=LR;
+  bgcolor="#0b0b18";
+  fontname="Helvetica";
+  fontsize=20;
+  fontcolor="#e0f7ff";
+  labelloc="t";
+  label="Head-to-Head Benchmark — Methodology";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#12122a", color="#00e5ff", fontcolor="#e0f7ff", penwidth=2];
+  edge [fontname="Helvetica", fontsize=10, color="#00e5ff", fontcolor="#8be9fd"];
+
+  model [label="Identical model\nqwen2.5:3b  Q4_K_M\n1.93 GB", fillcolor="#1a1a3a", color="#ff00c8"];
+  prompt [label="Identical prompt\ntemperature=0, seed=42\nn_predict=300", fillcolor="#1a1a3a", color="#ff00c8"];
+
+  pin0 [label="CUDA_VISIBLE_DEVICES=0\npinned to GPU0", color="#ff9100", fontcolor="#ffd9a8"];
+  pin1 [label="CUDA_VISIBLE_DEVICES=1\npinned to GPU1", color="#39ff14", fontcolor="#c8ffb0"];
+
+  p4000 [label="Quadro P4000\ntemp instance, port 48001", color="#ff9100", fontcolor="#ffd9a8"];
+  gtx1060 [label="GTX 1060 6GB\ntemp instance, port 48002", color="#39ff14", fontcolor="#c8ffb0"];
+
+  runs [label="3 runs each\n(greedy decode)", fillcolor="#1a1a3a"];
+
+  teardown [label="Teardown\nprocesses killed,\nproduction instances\nconfirmed unaffected", fillcolor="#12122a", color="#ff00c8", fontcolor="#ffd6f7"];
+
+  model -> pin0; model -> pin1;
+  prompt -> pin0; prompt -> pin1;
+  pin0 -> p4000;
+  pin1 -> gtx1060;
+  p4000 -> runs;
+  gtx1060 -> runs;
+  runs -> teardown;
+}

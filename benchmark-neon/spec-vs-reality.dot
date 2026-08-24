@@ -1,0 +1,40 @@
+digraph SpecVsReality {
+  rankdir=TB;
+  bgcolor="#0b0b18";
+  fontname="Helvetica";
+  fontsize=20;
+  fontcolor="#e0f7ff";
+  labelloc="t";
+  label="Paper Specs Predicted a Winner — Reality Disagreed";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#12122a", color="#00e5ff", fontcolor="#e0f7ff", penwidth=2];
+  edge [fontname="Helvetica", fontsize=10, color="#00e5ff", fontcolor="#8be9fd"];
+
+  subgraph cluster_spec {
+    label="On paper";
+    fontcolor="#ff00c8";
+    style="rounded";
+    color="#ff00c8";
+    p4000_spec [label="Quadro P4000 (GP104)\n1792 CUDA cores\n243 GB/s memory bandwidth\n8 GB VRAM", color="#ff9100", fontcolor="#ffd9a8"];
+    gtx_spec [label="GTX 1060 6GB (GP106)\n1280 CUDA cores\n192 GB/s memory bandwidth\n6 GB VRAM", color="#39ff14", fontcolor="#c8ffb0"];
+    prediction [label="Predicted: P4000 ~27% faster\n(more cores, more bandwidth)", fillcolor="#1a1a3a", color="#ff00c8", fontcolor="#ffd6f7"];
+    p4000_spec -> prediction;
+    gtx_spec -> prediction;
+  }
+
+  subgraph cluster_measured {
+    label="Measured (empirical)";
+    fontcolor="#39ff14";
+    style="rounded";
+    color="#39ff14";
+    p4000_real [label="Quadro P4000\n8.19 tok/s avg\n(identical model + prompt)", color="#ff9100", fontcolor="#ffd9a8"];
+    gtx_real [label="GTX 1060 6GB\n8.48 tok/s avg\n(identical model + prompt)", color="#39ff14", fontcolor="#c8ffb0"];
+    result [label="Result: statistical tie\nneither card wins meaningfully", fillcolor="#1a1a3a", color="#39ff14", fontcolor="#c8ffb0"];
+    p4000_real -> result;
+    gtx_real -> result;
+  }
+
+  why [label="Why the gap disappears:\nbatch=1 decode on a 3B model\nnever saturates either card's\nmemory bandwidth --\nsomething else (kernel-launch\noverhead, dequant cost) caps\nboth at nearly the same rate", shape=note, fillcolor="#1a1a3a", color="#ff00c8", fontcolor="#ffd6f7"];
+
+  prediction -> result [label="  did not hold  ", style=dashed, color="#ff00c8", fontcolor="#ff00c8"];
+  result -> why [style=dashed, arrowhead=none];
+}
