@@ -17,6 +17,16 @@
   <img alt="Status" src="https://img.shields.io/badge/status-point--in--time%20snapshot-orange">
 </p>
 
+<p align="center">
+  <img alt="GPU0" src="https://img.shields.io/badge/GPU0-Quadro%20P4000-76B900?logo=nvidia&logoColor=white">
+  <img alt="GPU1" src="https://img.shields.io/badge/GPU1-GTX%201060%206GB-76B900?logo=nvidia&logoColor=white">
+  <img alt="PCIe" src="https://img.shields.io/badge/PCIe-Gen1%2FGen2%2FGen3%20x16-76B900?logo=nvidia&logoColor=white">
+  <img alt="CPU" src="https://img.shields.io/badge/CPU-Intel%20Xeon%20E5--1660-0071C5?logo=intel&logoColor=white">
+  <img alt="Cores" src="https://img.shields.io/badge/cores-6c%2F12t-0071C5?logo=intel&logoColor=white">
+  <img alt="Disk" src="https://img.shields.io/badge/disk-SMART%20passed-4B0082">
+  <img alt="Storage" src="https://img.shields.io/badge/storage-2x%20SATA%20SSD-4B0082">
+</p>
+
 ---
 
 ## Table of contents
