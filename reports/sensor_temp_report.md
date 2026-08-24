@@ -1,6 +1,17 @@
-# Sensor, GPU & Disk Health Report — gpu-node-01
+# System Hardware, Sensor, GPU & Disk Health Report — gpu-node-01
 
 **Date:** 2026-08-24 11:10 CDT
+
+## System hardware (`dmidecode`)
+
+| Component | Detail |
+|---|---|
+| System | Dell Inc. **Precision T3600** workstation chassis |
+| Motherboard | Dell Inc. proprietary board, model **0PTTT9** (rev A01) |
+| BIOS | Dell A18, released 2019-06-25 |
+| RAM | 62 GiB usable (64 GB physical capacity), **fully populated**: 4× 16 GB DDR3-1600 dual-rank DIMMs (part `ACT16GHR72U4J1866C`), **Multi-bit ECC** active |
+
+All 4 of the board's memory slots are occupied — no headroom to add capacity without replacing existing DIMMs. ECC being active explains the clean, error-free memory behavior seen throughout this session's benchmarking under sustained load.
 
 ## CPU / chassis (`sensors`)
 
